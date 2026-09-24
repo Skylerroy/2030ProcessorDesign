@@ -7,11 +7,10 @@ name: Build and Deploy GitBook
 # 本工作流不使用任何来自 issue/PR 标题、body、评论等不可信输入，
 # 故不存在 Actions Injection 风险。
 
+# 2026-09-24：在线站点已下线，仓库转为 private。此处去掉 push / pull_request
+# 自动触发，只保留手动触发；要恢复发布需在 Settings -> Pages 里重新启用 Pages,
+# 并把下面的 push 触发加回来。
 on:
-  push:
-    branches: [main]
-  pull_request:
-    branches: [main]
   workflow_dispatch:
 
 concurrency:
@@ -52,7 +51,7 @@ jobs:
           NODE_OPTIONS: --max-old-space-size=8192
 
       - name: Upload artifact (PR preview only)
-        if: github.event_name == 'pull_request'
+        if: false  # PR 预览随自动触发一并停用
         uses: actions/upload-artifact@v4
         with:
           name: vitepress-dist
@@ -60,7 +59,7 @@ jobs:
           retention-days: 7
 
       - name: Upload Pages artifact
-        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        if: github.ref == 'refs/heads/main'
         uses: actions/upload-pages-artifact@v3
         with:
           path: docs/.vitepress/dist
@@ -68,7 +67,7 @@ jobs:
   deploy:
     name: Deploy to GitHub Pages
     needs: build
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     environment:
       name: github-pages

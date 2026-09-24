@@ -13,10 +13,11 @@ Golden/Lion Cove、AMD Zen 4/5、Apple M 系列、香山昆明湖）、多核与
 
 ## 在线阅读
 
-<https://skylerroy.github.io/2030ProcessorDesign/>（CI 部署后生效）
+在线站点已于 2026-09-24 下线，`https://skylerroy.github.io/2030ProcessorDesign/`
+不再可访问。仓库里仍带着 VitePress 站点壳（章节目录、全文中文搜索、公式与图
+渲染），可以按下面的说明在本地跑起来。
 
-本仓库公开的是本书的 **可读 Markdown 副本**，搭配一个 VitePress 站点壳让
-在线阅读体验接近纸质书（章节目录、全文中文搜索、公式与图清晰渲染）。
+本仓库存放的是本书的 **可读 Markdown 副本**。
 
 ## 关于源文本
 
@@ -26,15 +27,15 @@ Golden/Lion Cove、AMD Zen 4/5、Apple M 系列、香山昆明湖）、多核与
 
 也就是说：
 
-- ✅ 你可以**阅读**本书（在线或本地）
+- ✅ 你可以**阅读**本书（本地）
 - ✅ 你可以**引用**本书（见 [CITATION](./docs/about.md) 的 BibTeX）
 - ✅ 你可以**按 CC BY-NC-SA 4.0 的条款转载、衍生**（署名 + 非商业 + 相同方式共享）
 - ❌ 你**不能**从这个仓库重新编译出 PDF 或 LaTeX 源（必要资源不公开）
 - ❌ 你**不能**将本书用于商业目的（CC 非商业条款）
 
-## 本地预览（可选）
+## 本地预览
 
-如果你想在本地跑一个可交互的站点：
+在本地跑一个可交互的站点：
 
 ```bash
 git clone <this-repo>
