@@ -2,7 +2,7 @@
 
 《2030处理器设计》GitBook 版
 
-**著：王丰羽 assisted by Claude Code**
+**著：swingingroi assisted by Claude Code**
 
 ## 双许可证
 
@@ -24,7 +24,7 @@
 
 ## 贡献者
 
-- 王丰羽（主笔，全书内容的设计、撰写、审校）
+- swingingroi（主笔，全书内容的设计、撰写、审校）
 - Claude Code（Anthropic，协助章节撰写、代码示例、交叉引用整理、
   以及本 GitBook 版的自动化构建管线搭建）
 - 开源社区贡献者：见 GitHub 仓库的 Contributors 页

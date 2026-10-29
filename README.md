@@ -2,22 +2,19 @@
 
 > 从基础到超标量 —— 面向未来的现代处理器微架构
 >
-> **著：王丰羽 assisted by Claude Code**
+> **著：swingingroi assisted by Claude Code**
 
-一本系统讲解 2030 年代主流处理器微架构设计的中文技术书。从指令集架构起步，
-覆盖 Cache 与存储层次、分支预测、乱序执行引擎、真实处理器案例（Intel
-Golden/Lion Cove、AMD Zen 4/5、Apple M 系列、香山昆明湖）、多核与存储
-系统，以及 Chiplet、CXL、UCIe 等 2020 年代末的前沿进展。
+本书主要用于作者学习和补充 CPU 架构相关知识，不建议作为教材使用。欢迎指出书中的错误，友好讨论，相互学习，共同进步。
+
+本书整理了指令集架构、Cache 与存储层次、分支预测、乱序执行、真实处理器案例、多核与存储系统等主题的学习笔记。
 
 **8 篇 55 章，约 9 万行 Markdown，525 张原创架构图**。
 
 ## 在线阅读
 
-在线站点已于 2026-09-24 下线，`https://skylerroy.github.io/2030ProcessorDesign/`
-不再可访问。仓库里仍带着 VitePress 站点壳（章节目录、全文中文搜索、公式与图
-渲染），可以按下面的说明在本地跑起来。
+<https://skylerroy.github.io/2030ProcessorDesign/>
 
-本仓库存放的是本书的 **可读 Markdown 副本**。
+本仓库公开的是本书的 **可读 Markdown 副本**，提供章节目录、全文中文搜索、公式与图片展示。
 
 ## 关于源文本
 
@@ -27,7 +24,7 @@ Golden/Lion Cove、AMD Zen 4/5、Apple M 系列、香山昆明湖）、多核与
 
 也就是说：
 
-- ✅ 你可以**阅读**本书（本地）
+- ✅ 你可以**阅读**本书（在线或本地）
 - ✅ 你可以**引用**本书（见 [CITATION](./docs/about.md) 的 BibTeX）
 - ✅ 你可以**按 CC BY-NC-SA 4.0 的条款转载、衍生**（署名 + 非商业 + 相同方式共享）
 - ❌ 你**不能**从这个仓库重新编译出 PDF 或 LaTeX 源（必要资源不公开）

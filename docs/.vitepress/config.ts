@@ -166,7 +166,7 @@ export default defineConfig({
   title: '2030处理器设计',
   titleTemplate: ':title · 2030处理器设计',
   description:
-    '本书系统阐述面向 2030 年代的处理器设计原理与实践，涵盖从指令集架构到芯片系统级集成的完整知识体系。',
+    '本书主要用于作者学习和补充 CPU 架构相关知识，不建议作为教材使用。欢迎指出书中的错误，友好讨论，相互学习，共同进步。',
 
   lastUpdated: true,
   cleanUrls: true,
@@ -177,12 +177,12 @@ export default defineConfig({
 
   head: [
     ['link', { rel: 'icon', href: '/favicon.svg' }],
-    ['meta', { name: 'author', content: '王丰羽 assisted by Claude Code' }],
+    ['meta', { name: 'author', content: 'swingingroi assisted by Claude Code' }],
     // SEO / 搜索引擎优化
     ['meta', { name: 'keywords', content: '处理器设计,超标量处理器,乱序执行,分支预测,Cache,RISC-V,x86,ARM,Apple M,香山,UCIe,CXL,Chiplet,TAGE,ROB,微架构' }],
     ['meta', { property: 'og:type', content: 'book' }],
     ['meta', { property: 'og:title', content: '2030处理器设计' }],
-    ['meta', { property: 'og:description', content: '面向 2030 年代的现代处理器微架构设计原理与工业实践，55 章、525 幅原创架构图。' }],
+    ['meta', { property: 'og:description', content: '本书主要用于作者学习和补充 CPU 架构相关知识，不建议作为教材使用。欢迎指出书中的错误，友好讨论，相互学习，共同进步。' }],
     ['meta', { property: 'og:image', content: SITE_URL + '/cover.svg' }],
     ['meta', { property: 'og:url', content: SITE_URL + '/' }],
     ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
@@ -273,7 +273,7 @@ export default defineConfig({
     footer: {
       message:
         '正文与图片：<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-Hans" target="_blank">CC BY-NC-SA 4.0</a> · 本仓库少量站点配置代码：MIT',
-      copyright: '著：王丰羽 assisted by Claude Code'
+      copyright: '著：swingingroi assisted by Claude Code'
     },
 
     search: {

@@ -3,6 +3,12 @@
 所有重要变更将记录在这里。
 格式参考 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)，版本号遵循 [Semantic Versioning](https://semver.org/lang/zh-CN/)。
 
+## [2026-10-29] 重新上架
+
+- 恢复在线阅读及 GitHub Pages 自动部署。
+- 首页、前言和关于页面明确本书用于作者学习与补充 CPU 架构知识，不建议作为教材，欢迎友好讨论与勘误。
+- 统一使用 swingingroi 署名，同步更新封面、页脚、作者元数据、引用与许可中的署名。
+
 ## [v0.2.0] - 2026-04
 
 **GitBook 版正式发布**。8 篇 55 章 + 辅文（前言 / 符号 / 致谢 / 两个附录 / 参考文献）以 Markdown 副本 + 525 张原创架构图（SVG）公开出版。
