@@ -3,6 +3,13 @@
 所有重要变更将记录在这里。
 格式参考 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)，版本号遵循 [Semantic Versioning](https://semver.org/lang/zh-CN/)。
 
+## [2026-12-15] 处理器组织与互连增补
+
+- 第 46、47、52 章补充 Panther Lake、Apple M5 Pro 与 M5 Max、EPYC 9006 双 IOD 和 UCIe 4.0，增加缓存行在核间传递的示例。
+- 修订页表遍历、分支掩码、寄存器回收、发射仲裁、浮点除法和大小核面积模型等内容。测量结果与假设算例分别注明。
+- 恢复第 29 章缺失的后半部分、23 张表格和两段算法，补全 RISC-V 与 SystemVerilog 速查附录。
+- 重绘 108 张图，修复 ITTAGE 和并行指令长度解码的失败占位图。全书共 543 张图。
+
 ## [2026-10-29] 重新上架
 
 - 恢复在线阅读及 GitHub Pages 自动部署。

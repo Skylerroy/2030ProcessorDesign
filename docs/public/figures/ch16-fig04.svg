@@ -1,10 +1,48 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="120" viewBox="0 0 400 120">
-  <rect width="400" height="120" fill="#fee" stroke="#c00" stroke-width="2"/>
-  <text x="200" y="55" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#900">
-    TikZ 编译失败
-  </text>
-  <text x="200" y="80" text-anchor="middle" font-family="monospace" font-size="11" fill="#600">
-    ch16-fig04
-  </text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="490" viewBox="0 0 1000 490" role="img" aria-labelledby="title"><title id="title">ITTAGE · 并行读表与目标选择</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#49637a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="26" y="23" width="7" height="29" rx="2" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="48" y="46.45" text-anchor="start" font-weight="600" font-size="27.00" fill="#152e46">ITTAGE · 并行读表与目标选择</text>
+<text x="970" y="42.95" text-anchor="end" font-weight="600" font-size="17.00" fill="#49637a">16 / 04</text>
+<rect x="30" y="77" width="940" height="59" rx="8" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="500" y="113.85" text-anchor="middle" font-weight="600" font-size="21.00" fill="white">分支 PC 与全局历史寄存器 GHR</text>
+<path d="M104 140 L104 183" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="31" y="187" width="146" height="80" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="104" y="221.11" text-anchor="middle" font-weight="600" font-size="19.00" fill="#152e46">基础表 T0</text>
+<text x="104" y="245.591" text-anchor="middle" font-weight="400" font-size="17.29" fill="#152e46">仅用 PC</text>
+<path d="M104 270 L104 316" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<path d="M262 140 L262 183" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="189" y="187" width="146" height="80" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="262" y="221.11" text-anchor="middle" font-weight="600" font-size="19.00" fill="#155b9d">T1</text>
+<text x="262" y="245.591" text-anchor="middle" font-weight="400" font-size="17.29" fill="#155b9d">短历史</text>
+<path d="M262 270 L262 316" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<path d="M420 140 L420 183" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="347" y="187" width="146" height="80" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="420" y="221.11" text-anchor="middle" font-weight="600" font-size="19.00" fill="#155b9d">T2</text>
+<text x="420" y="245.591" text-anchor="middle" font-weight="400" font-size="17.29" fill="#155b9d">折叠历史</text>
+<path d="M420 270 L420 316" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<path d="M578 140 L578 183" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="505" y="187" width="146" height="80" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="578" y="221.11" text-anchor="middle" font-weight="600" font-size="19.00" fill="#155b9d">T3</text>
+<text x="578" y="245.591" text-anchor="middle" font-weight="400" font-size="17.29" fill="#155b9d">折叠历史</text>
+<path d="M578 270 L578 316" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<path d="M736 140 L736 183" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="663" y="187" width="146" height="80" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="736" y="221.11" text-anchor="middle" font-weight="600" font-size="19.00" fill="#155b9d">T4</text>
+<text x="736" y="245.591" text-anchor="middle" font-weight="400" font-size="17.29" fill="#155b9d">折叠历史</text>
+<path d="M736 270 L736 316" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<path d="M894 140 L894 183" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="821" y="187" width="146" height="80" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="894" y="221.11" text-anchor="middle" font-weight="600" font-size="19.00" fill="#155b9d">T5</text>
+<text x="894" y="245.591" text-anchor="middle" font-weight="400" font-size="17.29" fill="#155b9d">长历史</text>
+<path d="M894 270 L894 316" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="30" y="320" width="146" height="82" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="103" y="355.42" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">基础目标</text>
+<text x="103" y="378.613" text-anchor="middle" font-weight="400" font-size="16.38" fill="#152e46">未命中时使用</text>
+<rect x="190" y="320" width="780" height="82" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="580" y="354.49" text-anchor="middle" font-weight="600" font-size="21.00" fill="#04736a">比较标签，选取使用最长历史的命中表</text>
+<text x="580" y="381.548" text-anchor="middle" font-weight="400" font-size="19.11" fill="#04736a">带标签表项记录目标、标签和有用性等信息</text>
+<path d="M26 435H974" stroke="#d5e1ed" stroke-width="1.5"/>
+<text x="30" y="468.65" text-anchor="start" font-weight="400" font-size="19.00" fill="#49637a">按 T5 至 T1 的优先级选择匹配的目标。所有标签均未命中时使用 T0。</text>
+</g></svg>
