@@ -52,60 +52,60 @@
 </g>
 </g>
 </defs>
-<path fill-rule="nonzero" fill="rgb(92.498779%, 92.498779%, 92.498779%)" fill-opacity="1" stroke-width="0.79701" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 28.347986 0.000422043 C 28.347986 15.65393 15.656905 28.345012 -0.000516918 28.345012 C -15.654025 28.345012 -28.345107 15.65393 -28.345107 0.000422043 C -28.345107 -15.656999 -15.654025 -28.348081 -0.000516918 -28.348081 C 15.656905 -28.348081 28.347986 -15.656999 28.347986 0.000422043 Z M 28.347986 0.000422043 " transform="matrix(0.998179, 0, 0, -0.998179, 33.664578, 209.086359)"/>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<path fill-rule="nonzero" fill="#ebebeb" fill-opacity="1" stroke-width="0.79701" stroke-linecap="butt" stroke-linejoin="miter" stroke="#000000" stroke-opacity="1" stroke-miterlimit="10" d="M 28.347986 0.000422043 C 28.347986 15.65393 15.656905 28.345012 -0.000516918 28.345012 C -15.654025 28.345012 -28.345107 15.65393 -28.345107 0.000422043 C -28.345107 -15.656999 -15.654025 -28.348081 -0.000516918 -28.348081 C 15.656905 -28.348081 28.347986 -15.656999 28.347986 0.000422043 Z M 28.347986 0.000422043 " transform="matrix(0.998179, 0, 0, -0.998179, 33.664578, 209.086359)"/>
+<g fill="#000000" fill-opacity="1">
 <use xlink:href="#glyph-0-0" x="31.155157" y="213.194863"/>
 </g>
-<path fill-rule="nonzero" fill="rgb(80.000305%, 93.566895%, 98.745728%)" fill-opacity="1" stroke-width="0.79701" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 170.082675 0.000422043 C 170.082675 15.65393 157.391593 28.345012 141.734172 28.345012 C 126.07675 28.345012 113.385669 15.65393 113.385669 0.000422043 C 113.385669 -15.656999 126.07675 -28.348081 141.734172 -28.348081 C 157.391593 -28.348081 170.082675 -15.656999 170.082675 0.000422043 Z M 170.082675 0.000422043 " transform="matrix(0.998179, 0, 0, -0.998179, 33.664578, 209.086359)"/>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<path fill-rule="nonzero" fill="#bdbdbd" fill-opacity="1" stroke-width="0.79701" stroke-linecap="butt" stroke-linejoin="miter" stroke="#000000" stroke-opacity="1" stroke-miterlimit="10" d="M 170.082675 0.000422043 C 170.082675 15.65393 157.391593 28.345012 141.734172 28.345012 C 126.07675 28.345012 113.385669 15.65393 113.385669 0.000422043 C 113.385669 -15.656999 126.07675 -28.348081 141.734172 -28.348081 C 157.391593 -28.348081 170.082675 -15.656999 170.082675 0.000422043 Z M 170.082675 0.000422043 " transform="matrix(0.998179, 0, 0, -0.998179, 33.664578, 209.086359)"/>
+<g fill="#000000" fill-opacity="1">
 <use xlink:href="#glyph-0-1" x="171.397283" y="213.194863"/>
 </g>
-<path fill-rule="nonzero" fill="rgb(100%, 79.998779%, 79.998779%)" fill-opacity="1" stroke-width="0.79701" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 99.21533 121.890376 C 99.21533 137.547797 86.524249 150.238879 70.866827 150.238879 C 55.209406 150.238879 42.518324 137.547797 42.518324 121.890376 C 42.518324 106.236868 55.209406 93.545786 70.866827 93.545786 C 86.524249 93.545786 99.21533 106.236868 99.21533 121.890376 Z M 99.21533 121.890376 " transform="matrix(0.998179, 0, 0, -0.998179, 33.664578, 209.086359)"/>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<path fill-rule="nonzero" fill="#c7c7c7" fill-opacity="1" stroke-width="0.79701" stroke-linecap="butt" stroke-linejoin="miter" stroke="#000000" stroke-opacity="1" stroke-miterlimit="10" d="M 99.21533 121.890376 C 99.21533 137.547797 86.524249 150.238879 70.866827 150.238879 C 55.209406 150.238879 42.518324 137.547797 42.518324 121.890376 C 42.518324 106.236868 55.209406 93.545786 70.866827 93.545786 C 86.524249 93.545786 99.21533 106.236868 99.21533 121.890376 Z M 99.21533 121.890376 " transform="matrix(0.998179, 0, 0, -0.998179, 33.664578, 209.086359)"/>
+<g fill="#000000" fill-opacity="1">
 <use xlink:href="#glyph-0-2" x="98.012175" y="91.52585"/>
 </g>
-<path fill="none" stroke-width="0.79701" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 27.764893 7.439752 C 59.392806 15.912213 80.38416 16.135275 111.460287 8.097199 " transform="matrix(0.998179, 0, 0, -0.998179, 33.664578, 209.086359)"/>
-<path fill-rule="nonzero" fill="rgb(0%, 0%, 0%)" fill-opacity="1" d="M 147.425781 201.660156 L 143.941406 198.617188 L 144.921875 201.007812 L 142.902344 202.621094 "/>
-<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 83.832031 215.03125 L 124.972656 215.03125 L 124.972656 195.546875 L 83.832031 195.546875 Z M 83.832031 215.03125 "/>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<path fill="none" stroke-width="0.79701" stroke-linecap="butt" stroke-linejoin="miter" stroke="#000000" stroke-opacity="1" stroke-miterlimit="10" d="M 27.764893 7.439752 C 59.392806 15.912213 80.38416 16.135275 111.460287 8.097199 " transform="matrix(0.998179, 0, 0, -0.998179, 33.664578, 209.086359)"/>
+<path fill-rule="nonzero" fill="#000000" fill-opacity="1" d="M 147.425781 201.660156 L 143.941406 198.617188 L 144.921875 201.007812 L 142.902344 202.621094 "/>
+<path fill-rule="nonzero" fill="#ffffff" fill-opacity="1" d="M 83.832031 215.03125 L 124.972656 215.03125 L 124.972656 195.546875 L 83.832031 195.546875 Z M 83.832031 215.03125 "/>
+<g fill="#000000" fill-opacity="1">
 <use xlink:href="#glyph-1-0" x="92.63299" y="202.400557"/>
 <use xlink:href="#glyph-1-1" x="97.615898" y="202.400557"/>
 <use xlink:href="#glyph-1-2" x="100.509619" y="202.400557"/>
 <use xlink:href="#glyph-1-3" x="105.888305" y="202.400557"/>
 </g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<g fill="#000000" fill-opacity="1">
 <use xlink:href="#glyph-1-4" x="112.480278" y="202.400557"/>
 </g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<g fill="#000000" fill-opacity="1">
 <use xlink:href="#glyph-2-0" x="85.820419" y="212.52209"/>
 <use xlink:href="#glyph-2-1" x="92.308582" y="212.52209"/>
 </g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<g fill="#000000" fill-opacity="1">
 <use xlink:href="#glyph-1-5" x="101.295185" y="212.52209"/>
 <use xlink:href="#glyph-1-6" x="106.479227" y="212.52209"/>
 <use xlink:href="#glyph-1-7" x="110.573257" y="212.52209"/>
 <use xlink:href="#glyph-1-2" x="113.512395" y="212.52209"/>
 <use xlink:href="#glyph-1-3" x="118.891081" y="212.52209"/>
 </g>
-<path fill="none" stroke-width="0.79701" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 20.388177 20.263888 C 43.426228 43.161057 54.051046 61.002143 62.652649 91.651712 " transform="matrix(0.998179, 0, 0, -0.998179, 33.664578, 209.086359)"/>
-<path fill-rule="nonzero" fill="rgb(0%, 0%, 0%)" fill-opacity="1" d="M 96.894531 115.109375 L 93.789062 118.539062 L 96.199219 117.597656 L 97.773438 119.648438 "/>
-<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 31.046875 164.976562 L 77.660156 164.976562 L 77.660156 145.492188 L 31.046875 145.492188 Z M 31.046875 164.976562 "/>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<path fill="none" stroke-width="0.79701" stroke-linecap="butt" stroke-linejoin="miter" stroke="#000000" stroke-opacity="1" stroke-miterlimit="10" d="M 20.388177 20.263888 C 43.426228 43.161057 54.051046 61.002143 62.652649 91.651712 " transform="matrix(0.998179, 0, 0, -0.998179, 33.664578, 209.086359)"/>
+<path fill-rule="nonzero" fill="#000000" fill-opacity="1" d="M 96.894531 115.109375 L 93.789062 118.539062 L 96.199219 117.597656 L 97.773438 119.648438 "/>
+<path fill-rule="nonzero" fill="#ffffff" fill-opacity="1" d="M 31.046875 164.976562 L 77.660156 164.976562 L 77.660156 145.492188 L 31.046875 145.492188 Z M 31.046875 164.976562 "/>
+<g fill="#000000" fill-opacity="1">
 <use xlink:href="#glyph-1-0" x="42.43857" y="152.345883"/>
 <use xlink:href="#glyph-1-1" x="47.421479" y="152.345883"/>
 <use xlink:href="#glyph-1-8" x="50.315199" y="152.345883"/>
 </g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<g fill="#000000" fill-opacity="1">
 <use xlink:href="#glyph-1-1" x="57.186163" y="152.345883"/>
 </g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<g fill="#000000" fill-opacity="1">
 <use xlink:href="#glyph-1-4" x="62.571338" y="152.345883"/>
 </g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<g fill="#000000" fill-opacity="1">
 <use xlink:href="#glyph-2-0" x="33.036724" y="162.467416"/>
 <use xlink:href="#glyph-2-1" x="39.524886" y="162.467416"/>
 </g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<g fill="#000000" fill-opacity="1">
 <use xlink:href="#glyph-1-5" x="48.51149" y="162.467416"/>
 <use xlink:href="#glyph-1-6" x="53.695532" y="162.467416"/>
 <use xlink:href="#glyph-1-7" x="57.789562" y="162.467416"/>
@@ -113,25 +113,25 @@
 <use xlink:href="#glyph-1-3" x="66.107386" y="162.467416"/>
 <use xlink:href="#glyph-1-9" x="70.201416" y="162.467416"/>
 </g>
-<path fill="none" stroke-width="0.79701" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 121.349391 20.263888 C 98.31134 43.161057 87.682608 61.002143 79.081006 91.651712 " transform="matrix(0.998179, 0, 0, -0.998179, 33.664578, 209.086359)"/>
-<path fill-rule="nonzero" fill="rgb(0%, 0%, 0%)" fill-opacity="1" d="M 111.910156 115.109375 L 111.03125 119.648438 L 112.605469 117.597656 L 115.015625 118.539062 "/>
-<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 131.144531 164.976562 L 177.757812 164.976562 L 177.757812 145.492188 L 131.144531 145.492188 Z M 131.144531 164.976562 "/>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<path fill="none" stroke-width="0.79701" stroke-linecap="butt" stroke-linejoin="miter" stroke="#000000" stroke-opacity="1" stroke-miterlimit="10" d="M 121.349391 20.263888 C 98.31134 43.161057 87.682608 61.002143 79.081006 91.651712 " transform="matrix(0.998179, 0, 0, -0.998179, 33.664578, 209.086359)"/>
+<path fill-rule="nonzero" fill="#000000" fill-opacity="1" d="M 111.910156 115.109375 L 111.03125 119.648438 L 112.605469 117.597656 L 115.015625 118.539062 "/>
+<path fill-rule="nonzero" fill="#ffffff" fill-opacity="1" d="M 131.144531 164.976562 L 177.757812 164.976562 L 177.757812 145.492188 L 131.144531 145.492188 Z M 131.144531 164.976562 "/>
+<g fill="#000000" fill-opacity="1">
 <use xlink:href="#glyph-1-0" x="142.535941" y="152.345883"/>
 <use xlink:href="#glyph-1-1" x="147.51885" y="152.345883"/>
 <use xlink:href="#glyph-1-8" x="150.41257" y="152.345883"/>
 </g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<g fill="#000000" fill-opacity="1">
 <use xlink:href="#glyph-1-1" x="157.283534" y="152.345883"/>
 </g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<g fill="#000000" fill-opacity="1">
 <use xlink:href="#glyph-1-4" x="162.668709" y="152.345883"/>
 </g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<g fill="#000000" fill-opacity="1">
 <use xlink:href="#glyph-2-0" x="133.134095" y="162.467416"/>
 <use xlink:href="#glyph-2-1" x="139.622257" y="162.467416"/>
 </g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<g fill="#000000" fill-opacity="1">
 <use xlink:href="#glyph-1-5" x="148.608861" y="162.467416"/>
 <use xlink:href="#glyph-1-6" x="153.792903" y="162.467416"/>
 <use xlink:href="#glyph-1-7" x="157.886933" y="162.467416"/>
@@ -139,48 +139,48 @@
 <use xlink:href="#glyph-1-3" x="166.204757" y="162.467416"/>
 <use xlink:href="#glyph-1-9" x="170.298787" y="162.467416"/>
 </g>
-<path fill="none" stroke-width="0.79701" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 166.627163 -14.373412 C 243.528934 -58.770674 244.280303 56.908751 168.885181 15.64219 " transform="matrix(0.998179, 0, 0, -0.998179, 33.664578, 209.086359)"/>
-<path fill-rule="nonzero" fill="rgb(0%, 0%, 0%)" fill-opacity="1" d="M 199.988281 194.742188 L 204.609375 194.546875 L 202.25 193.488281 L 202.609375 190.929688 "/>
-<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 258.523438 214.320312 L 295.929688 214.320312 L 295.929688 203.851562 L 258.523438 203.851562 Z M 258.523438 214.320312 "/>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<path fill="none" stroke-width="0.79701" stroke-linecap="butt" stroke-linejoin="miter" stroke="#000000" stroke-opacity="1" stroke-miterlimit="10" d="M 166.627163 -14.373412 C 243.528934 -58.770674 244.280303 56.908751 168.885181 15.64219 " transform="matrix(0.998179, 0, 0, -0.998179, 33.664578, 209.086359)"/>
+<path fill-rule="nonzero" fill="#000000" fill-opacity="1" d="M 199.988281 194.742188 L 204.609375 194.546875 L 202.25 193.488281 L 202.609375 190.929688 "/>
+<path fill-rule="nonzero" fill="#ffffff" fill-opacity="1" d="M 258.523438 214.320312 L 295.929688 214.320312 L 295.929688 203.851562 L 258.523438 203.851562 Z M 258.523438 214.320312 "/>
+<g fill="#000000" fill-opacity="1">
 <use xlink:href="#glyph-1-0" x="260.513689" y="210.708399"/>
 <use xlink:href="#glyph-1-1" x="265.496598" y="210.708399"/>
 <use xlink:href="#glyph-1-2" x="268.390318" y="210.708399"/>
 <use xlink:href="#glyph-1-3" x="273.769004" y="210.708399"/>
 </g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<g fill="#000000" fill-opacity="1">
 <use xlink:href="#glyph-1-4" x="280.360977" y="210.708399"/>
 </g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<g fill="#000000" fill-opacity="1">
 <use xlink:href="#glyph-1-10" x="286.550684" y="210.708399"/>
 </g>
-<path fill="none" stroke-width="0.79701" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 63.427498 149.655786 C 51.644319 193.634317 88.852708 194.475693 78.940124 152.176 " transform="matrix(0.998179, 0, 0, -0.998179, 33.664578, 209.086359)"/>
-<path fill-rule="nonzero" fill="rgb(0%, 0%, 0%)" fill-opacity="1" d="M 111.828125 59.703125 L 114.808594 56.164062 L 112.433594 57.1875 L 110.785156 55.195312 "/>
-<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 85.554688 25.742188 L 123.25 25.742188 L 123.25 5.152344 L 85.554688 5.152344 Z M 85.554688 25.742188 "/>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<path fill="none" stroke-width="0.79701" stroke-linecap="butt" stroke-linejoin="miter" stroke="#000000" stroke-opacity="1" stroke-miterlimit="10" d="M 63.427498 149.655786 C 51.644319 193.634317 88.852708 194.475693 78.940124 152.176 " transform="matrix(0.998179, 0, 0, -0.998179, 33.664578, 209.086359)"/>
+<path fill-rule="nonzero" fill="#000000" fill-opacity="1" d="M 111.828125 59.703125 L 114.808594 56.164062 L 112.433594 57.1875 L 110.785156 55.195312 "/>
+<path fill-rule="nonzero" fill="#ffffff" fill-opacity="1" d="M 85.554688 25.742188 L 123.25 25.742188 L 123.25 5.152344 L 85.554688 5.152344 Z M 85.554688 25.742188 "/>
+<g fill="#000000" fill-opacity="1">
 <use xlink:href="#glyph-1-0" x="87.690008" y="12.007931"/>
 <use xlink:href="#glyph-1-1" x="92.672917" y="12.007931"/>
 <use xlink:href="#glyph-1-2" x="95.566637" y="12.007931"/>
 <use xlink:href="#glyph-1-3" x="100.945324" y="12.007931"/>
 </g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<g fill="#000000" fill-opacity="1">
 <use xlink:href="#glyph-1-4" x="107.530808" y="12.007931"/>
 </g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<g fill="#000000" fill-opacity="1">
 <use xlink:href="#glyph-1-10" x="113.720515" y="12.007931"/>
 </g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<g fill="#000000" fill-opacity="1">
 <use xlink:href="#glyph-1-0" x="87.543276" y="22.129464"/>
 <use xlink:href="#glyph-1-1" x="92.526185" y="22.129464"/>
 <use xlink:href="#glyph-1-8" x="95.419905" y="22.129464"/>
 </g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<g fill="#000000" fill-opacity="1">
 <use xlink:href="#glyph-1-1" x="102.297357" y="22.129464"/>
 </g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<g fill="#000000" fill-opacity="1">
 <use xlink:href="#glyph-1-4" x="107.682532" y="22.129464"/>
 </g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<g fill="#000000" fill-opacity="1">
 <use xlink:href="#glyph-1-10" x="113.872238" y="22.129464"/>
 </g>
 </svg>
