@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="313" viewBox="0 0 1000 313" role="img" aria-labelledby="title"><title id="title">Acquire 与 Release · 单向排序约束</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#49637a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="26" y="23" width="7" height="29" rx="2" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="48" y="46.45" text-anchor="start" font-weight="600" font-size="27.00" fill="#152e46">Acquire 与 Release · 单向排序约束</text>
+<text x="970" y="42.95" text-anchor="end" font-weight="600" font-size="17.00" fill="#49637a">37 / 02</text>
+<rect x="26" y="74" width="244.656" height="54" rx="4" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="148.328" y="108" text-anchor="middle" font-weight="600" font-size="20.00" fill="white">原程序顺序</text>
+<rect x="274.656" y="74" width="229.115" height="54" rx="4" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="389.213" y="108" text-anchor="middle" font-weight="600" font-size="20.00" fill="white">同步操作</text>
+<rect x="507.77" y="74" width="462.23" height="54" rx="4" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="738.885" y="108" text-anchor="middle" font-weight="600" font-size="20.00" fill="white">受约束的普通访问</text>
+<rect x="26" y="133" width="244.656" height="54" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="148.328" y="167" text-anchor="middle" font-weight="600" font-size="20.00" fill="#155b9d">获取后再读</text>
+<rect x="274.656" y="133" width="229.115" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="389.213" y="167" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">Acquire 读</text>
+<rect x="507.77" y="133" width="462.23" height="54" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="738.885" y="167" text-anchor="middle" font-weight="600" font-size="20.00" fill="#04736a">后续访问不得越过获取提前</text>
+<rect x="26" y="192" width="244.656" height="54" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="148.328" y="226" text-anchor="middle" font-weight="600" font-size="20.00" fill="#155b9d">先写再发布</text>
+<rect x="274.656" y="192" width="229.115" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="389.213" y="226" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">Release 写</text>
+<rect x="507.77" y="192" width="462.23" height="54" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="738.885" y="226" text-anchor="middle" font-weight="600" font-size="20.00" fill="#04736a">先前访问不得越过发布推迟</text>
+<path d="M26 258H974" stroke="#d5e1ed" stroke-width="1.5"/>
+<text x="30" y="291.65" text-anchor="start" font-weight="400" font-size="19.00" fill="#49637a">该图仅表示排序方向。不同指令集对访问范围、设备内存和累积性另有规定。</text>
+</g></svg>

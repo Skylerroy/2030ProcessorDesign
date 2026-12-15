@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="410" viewBox="0 0 1000 410" role="img" aria-labelledby="title"><title id="title">Intel Core · ROB 表项数示例</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#49637a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="26" y="23" width="7" height="29" rx="2" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="48" y="46.45" text-anchor="start" font-weight="600" font-size="27.00" fill="#152e46">Intel Core · ROB 表项数示例</text>
+<text x="970" y="42.95" text-anchor="end" font-weight="600" font-size="17.00" fill="#49637a">41 / 06</text>
+<text x="217" y="100.65" text-anchor="end" font-weight="600" font-size="19.00" fill="#152e46">Sandy Bridge</text>
+<rect x="240" y="79" width="620" height="31" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<rect x="240" y="79" width="203.44" height="31" rx="4" fill="#155b9d"/>
+<text x="879" y="101" text-anchor="start" font-weight="600" font-size="20.00" fill="#152e46">168</text>
+<text x="217" y="153.65" text-anchor="end" font-weight="600" font-size="19.00" fill="#152e46">Haswell</text>
+<rect x="240" y="132" width="620" height="31" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<rect x="240" y="132" width="232.50" height="31" rx="4" fill="#04736a"/>
+<text x="879" y="154" text-anchor="start" font-weight="600" font-size="20.00" fill="#152e46">192</text>
+<text x="217" y="206.65" text-anchor="end" font-weight="600" font-size="19.00" fill="#152e46">Skylake</text>
+<rect x="240" y="185" width="620" height="31" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<rect x="240" y="185" width="271.25" height="31" rx="4" fill="#155b9d"/>
+<text x="879" y="207" text-anchor="start" font-weight="600" font-size="20.00" fill="#152e46">224</text>
+<text x="217" y="259.65" text-anchor="end" font-weight="600" font-size="19.00" fill="#152e46">Ice Lake</text>
+<rect x="240" y="238" width="620" height="31" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<rect x="240" y="238" width="426.25" height="31" rx="4" fill="#04736a"/>
+<text x="879" y="260" text-anchor="start" font-weight="600" font-size="20.00" fill="#152e46">352</text>
+<text x="217" y="312.65" text-anchor="end" font-weight="600" font-size="19.00" fill="#152e46">Golden Cove</text>
+<rect x="240" y="291" width="620" height="31" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<rect x="240" y="291" width="620.00" height="31" rx="4" fill="#155b9d"/>
+<text x="879" y="313" text-anchor="start" font-weight="600" font-size="20.00" fill="#152e46">512</text>
+<path d="M26 355H974" stroke="#d5e1ed" stroke-width="1.5"/>
+<text x="30" y="388.65" text-anchor="start" font-weight="400" font-size="19.00" fill="#49637a">按章内所列配置绘制。表项是窗口容量单位，不能直接换算为每周期提交指令数。</text>
+</g></svg>

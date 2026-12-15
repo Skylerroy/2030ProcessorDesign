@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="394" viewBox="0 0 1000 394" role="img" aria-labelledby="title"><title id="title">BOP · 候选偏移的评分与使用</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#49637a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="26" y="23" width="7" height="29" rx="2" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="48" y="46.45" text-anchor="start" font-weight="600" font-size="27.00" fill="#152e46">BOP · 候选偏移的评分与使用</text>
+<text x="970" y="42.95" text-anchor="end" font-weight="600" font-size="17.00" fill="#49637a">7 / 03</text>
+<text x="28" y="125" text-anchor="start" font-weight="600" font-size="20.00" fill="#152e46">评分</text>
+<rect x="174" y="76" width="244" height="85" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="296" y="111.99" text-anchor="middle" font-weight="600" font-size="21.00" fill="#155b9d">当前行号 X</text>
+<text x="296" y="139.049" text-anchor="middle" font-weight="400" font-size="19.11" fill="#155b9d">选择候选偏移 D</text>
+<path d="M422 118.5 L448 118.5" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="452" y="76" width="244" height="85" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="574" y="111.99" text-anchor="middle" font-weight="600" font-size="21.00" fill="#152e46">查询近期请求表</text>
+<text x="574" y="139.049" text-anchor="middle" font-weight="400" font-size="19.11" fill="#152e46">检查 X − D</text>
+<path d="M700 118.5 L726 118.5" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="730" y="76" width="244" height="85" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="852" y="111.99" text-anchor="middle" font-weight="600" font-size="21.00" fill="#04736a">若命中</text>
+<text x="852" y="139.049" text-anchor="middle" font-weight="400" font-size="19.11" fill="#04736a">给 D 加分</text>
+<text x="28" y="249" text-anchor="start" font-weight="600" font-size="20.00" fill="#152e46">预取</text>
+<rect x="174" y="200" width="244" height="85" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="296" y="235.99" text-anchor="middle" font-weight="600" font-size="21.00" fill="#155b9d">一轮评分结束</text>
+<text x="296" y="263.048" text-anchor="middle" font-weight="400" font-size="19.11" fill="#155b9d">比较各候选</text>
+<path d="M422 242.5 L448 242.5" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="452" y="200" width="244" height="85" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="574" y="235.99" text-anchor="middle" font-weight="600" font-size="21.00" fill="#152e46">选定偏移 D*</text>
+<text x="574" y="263.048" text-anchor="middle" font-weight="400" font-size="19.11" fill="#152e46">满足启用条件</text>
+<path d="M700 242.5 L726 242.5" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="730" y="200" width="244" height="85" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="852" y="235.99" text-anchor="middle" font-weight="600" font-size="21.00" fill="#04736a">后续访问行 Y</text>
+<text x="852" y="263.048" text-anchor="middle" font-weight="400" font-size="19.11" fill="#04736a">尝试预取 Y + D*</text>
+<path d="M26 339H974" stroke="#d5e1ed" stroke-width="1.5"/>
+<text x="30" y="372.65" text-anchor="start" font-weight="400" font-size="19.00" fill="#49637a">偏移按缓存行计。评分查找过去的请求，生成预取地址时沿相反方向计算。</text>
+</g></svg>

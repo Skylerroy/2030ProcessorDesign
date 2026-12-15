@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="398" viewBox="0 0 1000 398" role="img" aria-labelledby="title"><title id="title">SHA-256 · 从 16 个历史字生成下一字</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#49637a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="26" y="23" width="7" height="29" rx="2" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="48" y="46.45" text-anchor="start" font-weight="600" font-size="27.00" fill="#152e46">SHA-256 · 从 16 个历史字生成下一字</text>
+<text x="970" y="42.95" text-anchor="end" font-weight="600" font-size="17.00" fill="#49637a">33 / 08</text>
+<rect x="26" y="75" width="225" height="80" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="138.5" y="122.35" text-anchor="middle" font-weight="600" font-size="21.00" fill="#152e46">W[t−16]</text>
+<rect x="267" y="75" width="225" height="80" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="379.5" y="108.49" text-anchor="middle" font-weight="600" font-size="21.00" fill="#155b9d">W[t−15]</text>
+<text x="379.5" y="135.549" text-anchor="middle" font-weight="400" font-size="19.11" fill="#155b9d">经过 σ₀</text>
+<rect x="508" y="75" width="225" height="80" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="620.5" y="122.35" text-anchor="middle" font-weight="600" font-size="21.00" fill="#152e46">W[t−7]</text>
+<rect x="749" y="75" width="225" height="80" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="861.5" y="108.49" text-anchor="middle" font-weight="600" font-size="21.00" fill="#155b9d">W[t−2]</text>
+<text x="861.5" y="135.549" text-anchor="middle" font-weight="400" font-size="19.11" fill="#155b9d">经过 σ₁</text>
+<path d="M137 159 L137 192" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<path d="M378 159 L378 192" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<path d="M620 159 L620 192" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<path d="M861 159 L861 192" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="26" y="196" width="948" height="54" rx="8" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="500" y="230.35" text-anchor="middle" font-weight="600" font-size="21.00" fill="white">四项相加，保留低 32 位</text>
+<path d="M500 253 L500 285" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="276" y="288" width="448" height="42" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="500" y="316.35" text-anchor="middle" font-weight="600" font-size="21.00" fill="#04736a">W[t] 进入调度窗口</text>
+<path d="M26 343H974" stroke="#d5e1ed" stroke-width="1.5"/>
+<text x="30" y="376.65" text-anchor="start" font-weight="400" font-size="19.00" fill="#49637a">每步移出最早的一个字。窗口仍保持 16 个字，每个字 32 位。</text>
+</g></svg>

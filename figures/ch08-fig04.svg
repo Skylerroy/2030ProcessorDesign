@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="518" viewBox="0 0 1000 518" role="img" aria-labelledby="title"><title id="title">双 Bank 指令缓存 · 跨行取 32 字节</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#49637a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="26" y="23" width="7" height="29" rx="2" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="48" y="46.45" text-anchor="start" font-weight="600" font-size="27.00" fill="#152e46">双 Bank 指令缓存 · 跨行取 32 字节</text>
+<text x="970" y="42.95" text-anchor="end" font-weight="600" font-size="17.00" fill="#49637a">8 / 04</text>
+<text x="28" y="125" text-anchor="start" font-weight="600" font-size="20.00" fill="#152e46">行 N</text>
+<rect x="174" y="76" width="244" height="85" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="296" y="125.85" text-anchor="middle" font-weight="600" font-size="21.00" fill="#155b9d">起始偏移 48</text>
+<path d="M422 118.5 L448 118.5" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="452" y="76" width="244" height="85" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="574" y="125.85" text-anchor="middle" font-weight="600" font-size="21.00" fill="#152e46">读取字节 48 至 63</text>
+<path d="M700 118.5 L726 118.5" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="730" y="76" width="244" height="85" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="852" y="125.85" text-anchor="middle" font-weight="600" font-size="21.00" fill="#04736a">保留前 16 字节</text>
+<text x="28" y="249" text-anchor="start" font-weight="600" font-size="20.00" fill="#152e46">行 N+1</text>
+<rect x="174" y="200" width="244" height="85" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="296" y="249.85" text-anchor="middle" font-weight="600" font-size="21.00" fill="#155b9d">下一行偏移 0</text>
+<path d="M422 242.5 L448 242.5" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="452" y="200" width="244" height="85" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="574" y="249.85" text-anchor="middle" font-weight="600" font-size="21.00" fill="#152e46">读取字节 0 至 15</text>
+<path d="M700 242.5 L726 242.5" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="730" y="200" width="244" height="85" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="852" y="249.85" text-anchor="middle" font-weight="600" font-size="21.00" fill="#04736a">保留后 16 字节</text>
+<text x="28" y="373" text-anchor="start" font-weight="600" font-size="20.00" fill="#152e46">组合</text>
+<rect x="174" y="324" width="244" height="85" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="296" y="373.85" text-anchor="middle" font-weight="600" font-size="21.00" fill="#155b9d">两个 Bank 分别命中</text>
+<path d="M422 366.5 L448 366.5" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="452" y="324" width="244" height="85" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="574" y="373.85" text-anchor="middle" font-weight="600" font-size="21.00" fill="#152e46">按 PC 对齐并拼接</text>
+<path d="M700 366.5 L726 366.5" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="730" y="324" width="244" height="85" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="852" y="373.85" text-anchor="middle" font-weight="600" font-size="21.00" fill="#04736a">输出 32 字节</text>
+<path d="M26 463H974" stroke="#d5e1ed" stroke-width="1.5"/>
+<text x="30" y="496.65" text-anchor="start" font-weight="400" font-size="19.00" fill="#49637a">行大小为 64 字节，假设相邻行映射到不同 Bank。</text>
+</g></svg>

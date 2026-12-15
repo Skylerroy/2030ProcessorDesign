@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="431" viewBox="0 0 1000 431" role="img" aria-labelledby="title"><title id="title">同组重命名 · 转发新分配的物理编号</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#49637a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="26" y="23" width="7" height="29" rx="2" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="48" y="46.45" text-anchor="start" font-weight="600" font-size="27.00" fill="#152e46">同组重命名 · 转发新分配的物理编号</text>
+<text x="970" y="42.95" text-anchor="end" font-weight="600" font-size="17.00" fill="#49637a">26 / 01</text>
+<rect x="26" y="74" width="131.429" height="54" rx="4" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="91.7143" y="108" text-anchor="middle" font-weight="600" font-size="20.00" fill="white">顺序</text>
+<rect x="161.429" y="74" width="321.029" height="54" rx="4" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="321.943" y="108" text-anchor="middle" font-weight="600" font-size="20.00" fill="white">指令</text>
+<rect x="486.457" y="74" width="212.686" height="54" rx="4" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="592.8" y="108" text-anchor="middle" font-weight="600" font-size="20.00" fill="white">目的映射</text>
+<rect x="703.143" y="74" width="266.857" height="54" rx="4" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="836.571" y="108" text-anchor="middle" font-weight="600" font-size="20.00" fill="white">从本组取得的源</text>
+<rect x="26" y="133" width="131.429" height="54" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="91.7143" y="167" text-anchor="middle" font-weight="600" font-size="20.00" fill="#155b9d">I0</text>
+<rect x="161.429" y="133" width="321.029" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="321.943" y="167" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">ADD x3, x1, x2</text>
+<rect x="486.457" y="133" width="212.686" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="592.8" y="167" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">x3 → P3</text>
+<rect x="703.143" y="133" width="266.857" height="54" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="836.571" y="167" text-anchor="middle" font-weight="600" font-size="20.00" fill="#04736a">无</text>
+<rect x="26" y="192" width="131.429" height="54" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="91.7143" y="226" text-anchor="middle" font-weight="600" font-size="20.00" fill="#155b9d">I1</text>
+<rect x="161.429" y="192" width="321.029" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="321.943" y="226" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">SUB x5, x3, x4</text>
+<rect x="486.457" y="192" width="212.686" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="592.8" y="226" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">x5 → P5</text>
+<rect x="703.143" y="192" width="266.857" height="54" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="836.571" y="226" text-anchor="middle" font-weight="600" font-size="20.00" fill="#04736a">P3</text>
+<rect x="26" y="251" width="131.429" height="54" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="91.7143" y="285" text-anchor="middle" font-weight="600" font-size="20.00" fill="#155b9d">I2</text>
+<rect x="161.429" y="251" width="321.029" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="321.943" y="285" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">OR x7, x5, x6</text>
+<rect x="486.457" y="251" width="212.686" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="592.8" y="285" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">x7 → P7</text>
+<rect x="703.143" y="251" width="266.857" height="54" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="836.571" y="285" text-anchor="middle" font-weight="600" font-size="20.00" fill="#04736a">P5</text>
+<rect x="26" y="310" width="131.429" height="54" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="91.7143" y="344" text-anchor="middle" font-weight="600" font-size="20.00" fill="#155b9d">I3</text>
+<rect x="161.429" y="310" width="321.029" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="321.943" y="344" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">AND x8, x3, x7</text>
+<rect x="486.457" y="310" width="212.686" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="592.8" y="344" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">x8 → P8</text>
+<rect x="703.143" y="310" width="266.857" height="54" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="836.571" y="344" text-anchor="middle" font-weight="600" font-size="20.00" fill="#04736a">P3、P7</text>
+<path d="M26 376H974" stroke="#d5e1ed" stroke-width="1.5"/>
+<text x="30" y="409.65" text-anchor="start" font-weight="400" font-size="19.00" fill="#49637a">I3 的两个源分别命中 I0 与 I2。转发的是物理寄存器编号，操作数值稍后产生。</text>
+</g></svg>

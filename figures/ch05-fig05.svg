@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="450" viewBox="0 0 1000 450" role="img" aria-labelledby="title"><title id="title">SRAM 阵列 · 行选择与列读写</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#49637a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="26" y="23" width="7" height="29" rx="2" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="48" y="46.45" text-anchor="start" font-weight="600" font-size="27.00" fill="#152e46">SRAM 阵列 · 行选择与列读写</text>
+<text x="970" y="42.95" text-anchor="end" font-weight="600" font-size="17.00" fill="#49637a">5 / 05</text>
+<rect x="30" y="163" width="183" height="78" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="121.5" y="195.49" text-anchor="middle" font-weight="600" font-size="21.00" fill="#155b9d">行地址译码</text>
+<text x="121.5" y="222.549" text-anchor="middle" font-weight="400" font-size="19.11" fill="#155b9d">选通一条字线</text>
+<path d="M218 202 L292 202" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="300" y="87" width="395" height="51" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="497.5" y="119.85" text-anchor="middle" font-weight="600" font-size="21.00" fill="#152e46">位线预充电</text>
+<path d="M497 141 L497 174" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="300" y="179" width="395" height="77" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="497.5" y="210.99" text-anchor="middle" font-weight="600" font-size="21.00" fill="#04736a">存储阵列</text>
+<text x="497.5" y="238.049" text-anchor="middle" font-weight="400" font-size="19.11" fill="#04736a">R 行 × C 列</text>
+<path d="M497 261 L497 298" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="300" y="303" width="395" height="66" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="497.5" y="343.35" text-anchor="middle" font-weight="600" font-size="21.00" fill="#155b9d">列选择与感应放大</text>
+<rect x="774" y="179" width="197" height="77" rx="8" fill="#fff1da" stroke="#efb974" stroke-width="1.4"/>
+<text x="872.5" y="210.99" text-anchor="middle" font-weight="600" font-size="21.00" fill="#9a4c13">写驱动器</text>
+<text x="872.5" y="238.049" text-anchor="middle" font-weight="400" font-size="19.11" fill="#9a4c13">输入数据</text>
+<path d="M769 217 L700 217" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="774" y="303" width="197" height="66" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="872.5" y="343.35" text-anchor="middle" font-weight="600" font-size="21.00" fill="#152e46">读数据输出</text>
+<path d="M700 336 L769 336" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<path d="M26 395H974" stroke="#d5e1ed" stroke-width="1.5"/>
+<text x="30" y="428.65" text-anchor="start" font-weight="400" font-size="19.00" fill="#49637a">读操作感测位线差分电压。写操作由写驱动器在选中的列上建立目标电平。</text>
+</g></svg>

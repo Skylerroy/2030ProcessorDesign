@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="431" viewBox="0 0 1000 431" role="img" aria-labelledby="title"><title id="title">功耗预算 · 同时活动的比例</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#49637a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="26" y="23" width="7" height="29" rx="2" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="48" y="46.45" text-anchor="start" font-weight="600" font-size="27.00" fill="#152e46">功耗预算 · 同时活动的比例</text>
+<text x="970" y="42.95" text-anchor="end" font-weight="600" font-size="17.00" fill="#49637a">46 / 01</text>
+<rect x="26" y="74" width="233" height="54" rx="4" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="142.5" y="108" text-anchor="middle" font-weight="600" font-size="20.00" fill="white">密度倍率 D</text>
+<rect x="263" y="74" width="233" height="54" rx="4" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="379.5" y="108" text-anchor="middle" font-weight="600" font-size="20.00" fill="white">单管功耗倍率 P</text>
+<rect x="500" y="74" width="233" height="54" rx="4" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="616.5" y="108" text-anchor="middle" font-weight="600" font-size="20.00" fill="white">全部活动的功耗倍率</text>
+<rect x="737" y="74" width="233" height="54" rx="4" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="853.5" y="108" text-anchor="middle" font-weight="600" font-size="20.00" fill="white">可活动比例上限</text>
+<rect x="26" y="133" width="233" height="54" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="142.5" y="167" text-anchor="middle" font-weight="600" font-size="20.00" fill="#155b9d">1.0</text>
+<rect x="263" y="133" width="233" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="379.5" y="167" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">1.0</text>
+<rect x="500" y="133" width="233" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="616.5" y="167" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">1.0</text>
+<rect x="737" y="133" width="233" height="54" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="853.5" y="167" text-anchor="middle" font-weight="600" font-size="20.00" fill="#04736a">100%</text>
+<rect x="26" y="192" width="233" height="54" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="142.5" y="226" text-anchor="middle" font-weight="600" font-size="20.00" fill="#155b9d">2.0</text>
+<rect x="263" y="192" width="233" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="379.5" y="226" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">0.5</text>
+<rect x="500" y="192" width="233" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="616.5" y="226" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">1.0</text>
+<rect x="737" y="192" width="233" height="54" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="853.5" y="226" text-anchor="middle" font-weight="600" font-size="20.00" fill="#04736a">100%</text>
+<rect x="26" y="251" width="233" height="54" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="142.5" y="285" text-anchor="middle" font-weight="600" font-size="20.00" fill="#155b9d">2.0</text>
+<rect x="263" y="251" width="233" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="379.5" y="285" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">0.8</text>
+<rect x="500" y="251" width="233" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="616.5" y="285" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">1.6</text>
+<rect x="737" y="251" width="233" height="54" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="853.5" y="285" text-anchor="middle" font-weight="600" font-size="20.00" fill="#04736a">62.5%</text>
+<rect x="26" y="310" width="233" height="54" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="142.5" y="344" text-anchor="middle" font-weight="600" font-size="20.00" fill="#155b9d">3.0</text>
+<rect x="263" y="310" width="233" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="379.5" y="344" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">0.8</text>
+<rect x="500" y="310" width="233" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="616.5" y="344" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">2.4</text>
+<rect x="737" y="310" width="233" height="54" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="853.5" y="344" text-anchor="middle" font-weight="600" font-size="20.00" fill="#04736a">41.7%</text>
+<path d="M26 376H974" stroke="#d5e1ed" stroke-width="1.5"/>
+<text x="30" y="409.65" text-anchor="start" font-weight="400" font-size="19.00" fill="#49637a">同面积、同预算且忽略关断漏电。可活动比例上限为 min(1, 1/(D × P))。</text>
+</g></svg>

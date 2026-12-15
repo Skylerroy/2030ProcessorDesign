@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="431" viewBox="0 0 1000 431" role="img" aria-labelledby="title"><title id="title">寄存器相关 · 四条指令的读写关系</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#49637a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="26" y="23" width="7" height="29" rx="2" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="48" y="46.45" text-anchor="start" font-weight="600" font-size="27.00" fill="#152e46">寄存器相关 · 四条指令的读写关系</text>
+<text x="970" y="42.95" text-anchor="end" font-weight="600" font-size="17.00" fill="#49637a">24 / 02</text>
+<rect x="26" y="74" width="172.057" height="54" rx="4" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="112.029" y="108" text-anchor="middle" font-weight="600" font-size="20.00" fill="white">指令</text>
+<rect x="202.057" y="74" width="185.6" height="54" rx="4" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="294.857" y="108" text-anchor="middle" font-weight="600" font-size="20.00" fill="white">源</text>
+<rect x="391.657" y="74" width="131.429" height="54" rx="4" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="457.371" y="108" text-anchor="middle" font-weight="600" font-size="20.00" fill="white">目的</text>
+<rect x="527.086" y="74" width="442.914" height="54" rx="4" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="748.543" y="108" text-anchor="middle" font-weight="600" font-size="20.00" fill="white">与更老指令的相关</text>
+<rect x="26" y="133" width="172.057" height="54" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="112.029" y="167" text-anchor="middle" font-weight="600" font-size="20.00" fill="#155b9d">I1　MUL</text>
+<rect x="202.057" y="133" width="185.6" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="294.857" y="167" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">x2、x3</text>
+<rect x="391.657" y="133" width="131.429" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="457.371" y="167" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">x1</text>
+<rect x="527.086" y="133" width="442.914" height="54" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="748.543" y="167" text-anchor="middle" font-weight="600" font-size="20.00" fill="#04736a">无</text>
+<rect x="26" y="192" width="172.057" height="54" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="112.029" y="226" text-anchor="middle" font-weight="600" font-size="20.00" fill="#155b9d">I2　ADD</text>
+<rect x="202.057" y="192" width="185.6" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="294.857" y="226" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">x1、x5</text>
+<rect x="391.657" y="192" width="131.429" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="457.371" y="226" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">x4</text>
+<rect x="527.086" y="192" width="442.914" height="54" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="748.543" y="226" text-anchor="middle" font-weight="600" font-size="20.00" fill="#04736a">读 I1 的 x1</text>
+<rect x="26" y="251" width="172.057" height="54" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="112.029" y="285" text-anchor="middle" font-weight="600" font-size="20.00" fill="#155b9d">I3　SUB</text>
+<rect x="202.057" y="251" width="185.6" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="294.857" y="285" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">x6、x7</text>
+<rect x="391.657" y="251" width="131.429" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="457.371" y="285" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">x1</text>
+<rect x="527.086" y="251" width="442.914" height="54" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="748.543" y="285" text-anchor="middle" font-weight="600" font-size="20.00" fill="#04736a">与 I1 写同名，与 I2 读同名</text>
+<rect x="26" y="310" width="172.057" height="54" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="112.029" y="344" text-anchor="middle" font-weight="600" font-size="20.00" fill="#155b9d">I4　MUL</text>
+<rect x="202.057" y="310" width="185.6" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="294.857" y="344" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">x1、x8</text>
+<rect x="391.657" y="310" width="131.429" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="457.371" y="344" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">x4</text>
+<rect x="527.086" y="310" width="442.914" height="54" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="748.543" y="344" text-anchor="middle" font-weight="600" font-size="20.00" fill="#04736a">读 I3 的 x1，与 I2 写同名</text>
+<path d="M26 376H974" stroke="#d5e1ed" stroke-width="1.5"/>
+<text x="30" y="409.65" text-anchor="start" font-weight="400" font-size="19.00" fill="#49637a">重命名可以消除 WAR 与 WAW 名字相关，RAW 数据依赖仍需满足。</text>
+</g></svg>

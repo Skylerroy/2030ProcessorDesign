@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="355" viewBox="0 0 1000 355" role="img" aria-labelledby="title"><title id="title">Meteor Lake · 功能裸片与基础裸片</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#49637a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="26" y="23" width="7" height="29" rx="2" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="48" y="46.45" text-anchor="start" font-weight="600" font-size="27.00" fill="#152e46">Meteor Lake · 功能裸片与基础裸片</text>
+<text x="970" y="42.95" text-anchor="end" font-weight="600" font-size="17.00" fill="#49637a">52 / 06</text>
+<rect x="26" y="78" width="228" height="80" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="140" y="111.49" text-anchor="middle" font-weight="600" font-size="21.00" fill="#155b9d">计算 Tile</text>
+<text x="140" y="138.549" text-anchor="middle" font-weight="400" font-size="19.11" fill="#155b9d">P 核与 E 核</text>
+<rect x="266" y="78" width="228" height="80" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="380" y="111.49" text-anchor="middle" font-weight="600" font-size="21.00" fill="#04736a">SoC Tile</text>
+<text x="380" y="138.549" text-anchor="middle" font-weight="400" font-size="19.11" fill="#04736a">低功耗 E 核等</text>
+<rect x="506" y="78" width="228" height="80" rx="8" fill="#efeafb" stroke="#baa7df" stroke-width="1.4"/>
+<text x="620" y="111.49" text-anchor="middle" font-weight="600" font-size="21.00" fill="#61449c">图形 Tile</text>
+<text x="620" y="138.549" text-anchor="middle" font-weight="400" font-size="19.11" fill="#61449c">GPU</text>
+<rect x="746" y="78" width="228" height="80" rx="8" fill="#fff1da" stroke="#efb974" stroke-width="1.4"/>
+<text x="860" y="111.49" text-anchor="middle" font-weight="600" font-size="21.00" fill="#9a4c13">I/O Tile</text>
+<text x="860" y="138.549" text-anchor="middle" font-weight="400" font-size="19.11" fill="#9a4c13">外设接口</text>
+<path d="M140 163 L140 197" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)" marker-start="url(#head)"/>
+<path d="M381 163 L381 197" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)" marker-start="url(#head)"/>
+<path d="M621 163 L621 197" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)" marker-start="url(#head)"/>
+<path d="M861 163 L861 197" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)" marker-start="url(#head)"/>
+<rect x="26" y="201" width="948" height="44" rx="8" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="500" y="230.35" text-anchor="middle" font-weight="600" font-size="21.00" fill="white">基础裸片　·　Foveros 垂直连接</text>
+<rect x="26" y="250" width="948" height="39" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="500" y="276.85" text-anchor="middle" font-weight="600" font-size="21.00" fill="#152e46">封装基板</text>
+<path d="M26 300H974" stroke="#d5e1ed" stroke-width="1.5"/>
+<text x="30" y="333.65" text-anchor="start" font-weight="400" font-size="19.00" fill="#49637a">纵向剖面示意。框的宽度和间距不代表实际尺寸。</text>
+</g></svg>

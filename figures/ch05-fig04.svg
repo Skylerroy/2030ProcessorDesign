@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="532" viewBox="0 0 1000 532" role="img" aria-labelledby="title"><title id="title">8T SRAM · 写入与独立读口</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#49637a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="26" y="23" width="7" height="29" rx="2" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="48" y="46.45" text-anchor="start" font-weight="600" font-size="27.00" fill="#152e46">8T SRAM · 写入与独立读口</text>
+<text x="970" y="42.95" text-anchor="end" font-weight="600" font-size="17.00" fill="#49637a">5 / 04</text>
+<rect x="308" y="79" width="384" height="66" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="500" y="119.35" text-anchor="middle" font-weight="600" font-size="21.00" fill="#155b9d">反相器 1　·　P1 与 N1</text>
+<rect x="308" y="231" width="384" height="66" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="500" y="271.35" text-anchor="middle" font-weight="600" font-size="21.00" fill="#155b9d">反相器 2　·　P2 与 N2</text>
+<path d="M308 112 H260 V264 H308 M692 264 H740 V112 H692" fill="none" stroke="#152e46" stroke-width="3" marker-end="url(#head)"/>
+<circle cx="260" cy="188" r="5" fill="#04736a"/>
+<text x="260" y="168.35" text-anchor="middle" font-weight="600" font-size="21.00" fill="#04736a">Q̅</text>
+<circle cx="740" cy="188" r="5" fill="#04736a"/>
+<text x="740" y="168.35" text-anchor="middle" font-weight="600" font-size="21.00" fill="#04736a">Q</text>
+<rect x="62" y="155" width="142" height="67" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="133" y="182.92" text-anchor="middle" font-weight="600" font-size="18.00" fill="#04736a">N3</text>
+<text x="133" y="206.113" text-anchor="middle" font-weight="400" font-size="16.38" fill="#04736a">访问管</text>
+<path d="M133 102 L133 149" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<text x="133" y="89.95" text-anchor="middle" font-weight="400" font-size="17.00" fill="#49637a">WWL</text>
+<text x="133" y="285" text-anchor="middle" font-weight="600" font-size="20.00" fill="#155b9d">WBL̅</text>
+<path d="M133 251 L133 228" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)" marker-start="url(#head)"/>
+<rect x="796" y="155" width="142" height="67" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="867" y="182.92" text-anchor="middle" font-weight="600" font-size="18.00" fill="#04736a">N4</text>
+<text x="867" y="206.113" text-anchor="middle" font-weight="400" font-size="16.38" fill="#04736a">访问管</text>
+<path d="M867 102 L867 149" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<text x="867" y="89.95" text-anchor="middle" font-weight="400" font-size="17.00" fill="#49637a">WWL</text>
+<text x="867" y="285" text-anchor="middle" font-weight="600" font-size="20.00" fill="#155b9d">WBL</text>
+<path d="M867 251 L867 228" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)" marker-start="url(#head)"/>
+<path d="M209 188 L255 188" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)" marker-start="url(#head)"/>
+<path d="M745 188 L791 188" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)" marker-start="url(#head)"/>
+<text x="500" y="193.65" text-anchor="middle" font-weight="400" font-size="19.00" fill="#49637a">互补存储节点</text>
+<rect x="26" y="352" width="186" height="61" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="119" y="388.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#155b9d">预充电读位线 RBL</text>
+<rect x="264" y="352" width="210" height="61" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="369" y="388.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#04736a">读管 1　·　RWL 控制</text>
+<rect x="526" y="352" width="218" height="61" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="635" y="388.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#04736a">读管 2　·　Q 控制</text>
+<rect x="796" y="352" width="178" height="61" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="885" y="388.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">地 GND</text>
+<path d="M216 383 L260 383" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<path d="M478 383 L522 383" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<path d="M748 383 L792 383" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<path d="M26 477H974" stroke="#d5e1ed" stroke-width="1.5"/>
+<text x="30" y="510.65" text-anchor="start" font-weight="400" font-size="19.00" fill="#49637a">下方为独立的串联放电路径。存储节点只控制读管栅极，不直接驱动读位线。</text>
+</g></svg>

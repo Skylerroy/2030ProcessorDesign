@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="518" viewBox="0 0 1000 518" role="img" aria-labelledby="title"><title id="title">双簇执行示例 · 寄存器副本与跨簇转发</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#49637a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="26" y="23" width="7" height="29" rx="2" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="48" y="46.45" text-anchor="start" font-weight="600" font-size="27.00" fill="#152e46">双簇执行示例 · 寄存器副本与跨簇转发</text>
+<text x="970" y="42.95" text-anchor="end" font-weight="600" font-size="17.00" fill="#49637a">35 / 02</text>
+<rect x="220" y="73" width="560" height="57" rx="8" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="500" y="108.85" text-anchor="middle" font-weight="600" font-size="21.00" fill="white">整数发射队列与端口选择</text>
+<path d="M232 134 L232 177" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="55" y="180" width="354" height="83" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="232" y="214.99" text-anchor="middle" font-weight="600" font-size="21.00" fill="#155b9d">簇 0</text>
+<text x="232" y="242.049" text-anchor="middle" font-weight="400" font-size="19.11" fill="#155b9d">整数寄存器副本 0</text>
+<path d="M232 268 L232 313" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="55" y="317" width="354" height="85" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="232" y="352.99" text-anchor="middle" font-weight="600" font-size="21.00" fill="#04736a">整数运算单元</text>
+<text x="232" y="380.048" text-anchor="middle" font-weight="400" font-size="19.11" fill="#04736a">本地旁路与写回</text>
+<path d="M768 134 L768 177" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="591" y="180" width="354" height="83" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="768" y="214.99" text-anchor="middle" font-weight="600" font-size="21.00" fill="#155b9d">簇 1</text>
+<text x="768" y="242.049" text-anchor="middle" font-weight="400" font-size="19.11" fill="#155b9d">整数寄存器副本 1</text>
+<path d="M768 268 L768 313" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="591" y="317" width="354" height="85" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="768" y="352.99" text-anchor="middle" font-weight="600" font-size="21.00" fill="#04736a">整数运算单元</text>
+<text x="768" y="380.048" text-anchor="middle" font-weight="400" font-size="19.11" fill="#04736a">本地旁路与写回</text>
+<path d="M416 358 L584 358" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)" marker-start="url(#head)"/>
+<text x="500" y="331.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#9a4c13">跨簇转发</text>
+<path d="M26 463H974" stroke="#d5e1ed" stroke-width="1.5"/>
+<text x="30" y="496.65" text-anchor="start" font-weight="400" font-size="19.00" fill="#49637a">本地结果还需送达另一份寄存器副本。跨簇传输可能增加消费者的等待时间。</text>
+</g></svg>

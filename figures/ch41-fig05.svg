@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="304" viewBox="0 0 1000 304" role="img" aria-labelledby="title"><title id="title">归一化 IPC · 同一工作负载的换算示例</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#49637a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="26" y="23" width="7" height="29" rx="2" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="48" y="46.45" text-anchor="start" font-weight="600" font-size="27.00" fill="#152e46">归一化 IPC · 同一工作负载的换算示例</text>
+<text x="970" y="42.95" text-anchor="end" font-weight="600" font-size="17.00" fill="#49637a">41 / 05</text>
+<text x="217" y="100.65" text-anchor="end" font-weight="600" font-size="19.00" fill="#152e46">基准核</text>
+<rect x="240" y="79" width="620" height="31" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<rect x="240" y="79" width="387.50" height="31" rx="4" fill="#155b9d"/>
+<text x="879" y="101" text-anchor="start" font-weight="600" font-size="20.00" fill="#152e46">1.00</text>
+<text x="217" y="153.65" text-anchor="end" font-weight="600" font-size="19.00" fill="#152e46">配置 A</text>
+<rect x="240" y="132" width="620" height="31" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<rect x="240" y="132" width="484.38" height="31" rx="4" fill="#04736a"/>
+<text x="879" y="154" text-anchor="start" font-weight="600" font-size="20.00" fill="#152e46">1.25</text>
+<text x="217" y="206.65" text-anchor="end" font-weight="600" font-size="19.00" fill="#152e46">配置 B</text>
+<rect x="240" y="185" width="620" height="31" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<rect x="240" y="185" width="620.00" height="31" rx="4" fill="#155b9d"/>
+<text x="879" y="207" text-anchor="start" font-weight="600" font-size="20.00" fill="#152e46">1.60</text>
+<path d="M26 249H974" stroke="#d5e1ed" stroke-width="1.5"/>
+<text x="30" y="282.65" text-anchor="start" font-weight="400" font-size="19.00" fill="#49637a">假设每次提交 1,000 条指令，分别花费 500、400、312.5 个周期（多次运行的均值）。</text>
+</g></svg>

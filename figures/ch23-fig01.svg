@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="372" viewBox="0 0 1000 372" role="img" aria-labelledby="title"><title id="title">DSB · 按组索引与按路匹配</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#49637a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="26" y="23" width="7" height="29" rx="2" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="48" y="46.45" text-anchor="start" font-weight="600" font-size="27.00" fill="#152e46">DSB · 按组索引与按路匹配</text>
+<text x="970" y="42.95" text-anchor="end" font-weight="600" font-size="17.00" fill="#49637a">23 / 01</text>
+<rect x="26" y="74" width="312" height="54" rx="4" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="182" y="108" text-anchor="middle" font-weight="600" font-size="20.00" fill="white">层次</text>
+<rect x="342" y="74" width="312" height="54" rx="4" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="498" y="108" text-anchor="middle" font-weight="600" font-size="20.00" fill="white">示例组织</text>
+<rect x="658" y="74" width="312" height="54" rx="4" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="814" y="108" text-anchor="middle" font-weight="600" font-size="20.00" fill="white">作用</text>
+<rect x="26" y="133" width="312" height="54" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="182" y="167" text-anchor="middle" font-weight="600" font-size="20.00" fill="#155b9d">组</text>
+<rect x="342" y="133" width="312" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="498" y="167" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">32 组</text>
+<rect x="658" y="133" width="312" height="54" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="814" y="167" text-anchor="middle" font-weight="600" font-size="20.00" fill="#04736a">按取指地址选择组</text>
+<rect x="26" y="192" width="312" height="54" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="182" y="226" text-anchor="middle" font-weight="600" font-size="20.00" fill="#155b9d">路</text>
+<rect x="342" y="192" width="312" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="498" y="226" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">每组 8 路</text>
+<rect x="658" y="192" width="312" height="54" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="814" y="226" text-anchor="middle" font-weight="600" font-size="20.00" fill="#04736a">比较标签，定位候选项</text>
+<rect x="26" y="251" width="312" height="54" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="182" y="285" text-anchor="middle" font-weight="600" font-size="20.00" fill="#155b9d">微操作</text>
+<rect x="342" y="251" width="312" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="498" y="285" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">每路最多 6 个</text>
+<rect x="658" y="251" width="312" height="54" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="814" y="285" text-anchor="middle" font-weight="600" font-size="20.00" fill="#04736a">命中后送往后端</text>
+<path d="M26 317H974" stroke="#d5e1ed" stroke-width="1.5"/>
+<text x="30" y="350.65" text-anchor="start" font-weight="400" font-size="19.00" fill="#49637a">容量上限为 32 × 8 × 6 = 1536 个微操作。受块边界与填充限制，实际利用量可能更低。</text>
+</g></svg>

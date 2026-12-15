@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500" role="img" aria-labelledby="title"><title id="title">CPI 栈 · 按停顿来源分组</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#49637a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="26" y="23" width="7" height="29" rx="2" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="48" y="46.45" text-anchor="start" font-weight="600" font-size="27.00" fill="#152e46">CPI 栈 · 按停顿来源分组</text>
+<text x="970" y="42.95" text-anchor="end" font-weight="600" font-size="17.00" fill="#49637a">4 / 01</text>
+<rect x="142" y="85" width="24" height="18" fill="#155b9d"/>
+<text x="207" y="100.3" text-anchor="middle" font-weight="400" font-size="18.00" fill="#152e46">基础</text>
+<rect x="292" y="85" width="24" height="18" fill="#9a4c13"/>
+<text x="357" y="100.3" text-anchor="middle" font-weight="400" font-size="18.00" fill="#152e46">分支</text>
+<rect x="442" y="85" width="24" height="18" fill="#04736a"/>
+<text x="507" y="100.3" text-anchor="middle" font-weight="400" font-size="18.00" fill="#152e46">缓存</text>
+<rect x="592" y="85" width="24" height="18" fill="#61449c"/>
+<text x="657" y="100.3" text-anchor="middle" font-weight="400" font-size="18.00" fill="#152e46">内存</text>
+<rect x="742" y="85" width="24" height="18" fill="#49637a"/>
+<text x="807" y="100.3" text-anchor="middle" font-weight="400" font-size="18.00" fill="#152e46">其他</text>
+<text x="148" y="168" text-anchor="end" font-weight="600" font-size="20.00" fill="#152e46">gcc</text>
+<rect x="171" y="145" width="180.8" height="33" fill="#155b9d"/>
+<rect x="351.8" y="145" width="67.8" height="33" fill="#9a4c13"/>
+<rect x="419.6" y="145" width="101.7" height="33" fill="#04736a"/>
+<rect x="521.3000000000001" y="145" width="33.9" height="33" fill="#61449c"/>
+<rect x="555.2" y="145" width="45.2" height="33" fill="#49637a"/>
+<text x="610.4" y="167.65" text-anchor="start" font-weight="600" font-size="19.00" fill="#152e46">0.76</text>
+<text x="148" y="229" text-anchor="end" font-weight="600" font-size="20.00" fill="#152e46">mcf</text>
+<rect x="171" y="206" width="158.20000000000002" height="33" fill="#155b9d"/>
+<rect x="329.20000000000005" y="206" width="28.25" height="33" fill="#9a4c13"/>
+<rect x="357.45000000000005" y="206" width="367.25" height="33" fill="#04736a"/>
+<rect x="724.7" y="206" width="124.3" height="33" fill="#61449c"/>
+<rect x="849.0" y="206" width="22.6" height="33" fill="#49637a"/>
+<text x="881.6" y="228.65" text-anchor="start" font-weight="600" font-size="19.00" fill="#152e46">1.24</text>
+<text x="148" y="290" text-anchor="end" font-weight="600" font-size="20.00" fill="#152e46">lbm</text>
+<rect x="171" y="267" width="124.3" height="33" fill="#155b9d"/>
+<rect x="295.3" y="267" width="11.3" height="33" fill="#9a4c13"/>
+<rect x="306.6" y="267" width="271.2" height="33" fill="#04736a"/>
+<rect x="577.8" y="267" width="84.75" height="33" fill="#61449c"/>
+<rect x="662.55" y="267" width="16.95" height="33" fill="#49637a"/>
+<text x="689.5" y="289.65" text-anchor="start" font-weight="600" font-size="19.00" fill="#152e46">0.90</text>
+<text x="148" y="351" text-anchor="end" font-weight="600" font-size="20.00" fill="#152e46">deepsjeng</text>
+<rect x="171" y="328" width="169.5" height="33" fill="#155b9d"/>
+<rect x="340.5" y="328" width="101.7" height="33" fill="#9a4c13"/>
+<rect x="442.2" y="328" width="28.25" height="33" fill="#04736a"/>
+<rect x="470.45" y="328" width="11.3" height="33" fill="#61449c"/>
+<rect x="481.75" y="328" width="33.9" height="33" fill="#49637a"/>
+<text x="525.65" y="350.65" text-anchor="start" font-weight="600" font-size="19.00" fill="#152e46">0.61</text>
+<text x="148" y="412" text-anchor="end" font-weight="600" font-size="20.00" fill="#152e46">exchange2</text>
+<rect x="171" y="389" width="141.25" height="33" fill="#155b9d"/>
+<rect x="312.25" y="389" width="16.95" height="33" fill="#9a4c13"/>
+<rect x="329.2" y="389" width="11.3" height="33" fill="#04736a"/>
+<rect x="340.5" y="389" width="5.65" height="33" fill="#61449c"/>
+<rect x="346.15" y="389" width="22.6" height="33" fill="#49637a"/>
+<text x="378.75" y="411.65" text-anchor="start" font-weight="600" font-size="19.00" fill="#152e46">0.35</text>
+<path d="M26 445H974" stroke="#d5e1ed" stroke-width="1.5"/>
+<text x="30" y="478.65" text-anchor="start" font-weight="400" font-size="19.00" fill="#49637a">各段长度以每条指令的平均周期数计。各项归因互斥时，总和等于 CPI。</text>
+</g></svg>

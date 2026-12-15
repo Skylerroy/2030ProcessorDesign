@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="372" viewBox="0 0 1000 372" role="img" aria-labelledby="title"><title id="title">电源门控 · 开关位置</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#49637a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="26" y="23" width="7" height="29" rx="2" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="48" y="46.45" text-anchor="start" font-weight="600" font-size="27.00" fill="#152e46">电源门控 · 开关位置</text>
+<text x="970" y="42.95" text-anchor="end" font-weight="600" font-size="17.00" fill="#49637a">49 / 03</text>
+<rect x="26" y="74" width="312" height="54" rx="4" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="182" y="108" text-anchor="middle" font-weight="600" font-size="20.00" fill="white">连接顺序</text>
+<rect x="342" y="74" width="312" height="54" rx="4" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="498" y="108" text-anchor="middle" font-weight="600" font-size="20.00" fill="white">Header 结构</text>
+<rect x="658" y="74" width="312" height="54" rx="4" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="814" y="108" text-anchor="middle" font-weight="600" font-size="20.00" fill="white">Footer 结构</text>
+<rect x="26" y="133" width="312" height="54" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="182" y="167" text-anchor="middle" font-weight="600" font-size="20.00" fill="#155b9d">电源侧</text>
+<rect x="342" y="133" width="312" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="498" y="167" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">VDD → PMOS 开关</text>
+<rect x="658" y="133" width="312" height="54" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="814" y="167" text-anchor="middle" font-weight="600" font-size="20.00" fill="#04736a">VDD</text>
+<rect x="26" y="192" width="312" height="54" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="182" y="226" text-anchor="middle" font-weight="600" font-size="20.00" fill="#155b9d">逻辑电路</text>
+<rect x="342" y="192" width="312" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="498" y="226" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">虚拟电源 → 逻辑</text>
+<rect x="658" y="192" width="312" height="54" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="814" y="226" text-anchor="middle" font-weight="600" font-size="20.00" fill="#04736a">逻辑 → 虚拟地</text>
+<rect x="26" y="251" width="312" height="54" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="182" y="285" text-anchor="middle" font-weight="600" font-size="20.00" fill="#155b9d">接地侧</text>
+<rect x="342" y="251" width="312" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="498" y="285" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">GND</text>
+<rect x="658" y="251" width="312" height="54" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="814" y="285" text-anchor="middle" font-weight="600" font-size="20.00" fill="#04736a">NMOS 开关 → GND</text>
+<path d="M26 317H974" stroke="#d5e1ed" stroke-width="1.5"/>
+<text x="30" y="350.65" text-anchor="start" font-weight="400" font-size="19.00" fill="#49637a">Header 切断供电侧，Footer 切断接地侧。两种电路都需要处理唤醒和状态保持。</text>
+</g></svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="372" viewBox="0 0 1000 372" role="img" aria-labelledby="title"><title id="title">SVE · 512 位向量在不同宽度的数据通路上执行</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#49637a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="26" y="23" width="7" height="29" rx="2" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="48" y="46.45" text-anchor="start" font-weight="600" font-size="27.00" fill="#152e46">SVE · 512 位向量在不同宽度的数据通路上执行</text>
+<text x="970" y="42.95" text-anchor="end" font-weight="600" font-size="17.00" fill="#49637a">32 / 07</text>
+<rect x="26" y="74" width="245.474" height="54" rx="4" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="148.737" y="108" text-anchor="middle" font-weight="600" font-size="20.00" fill="white">通路位宽</text>
+<rect x="275.474" y="74" width="494.947" height="54" rx="4" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="522.947" y="108" text-anchor="middle" font-weight="600" font-size="20.00" fill="white">每拍处理范围</text>
+<rect x="774.421" y="74" width="195.579" height="54" rx="4" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="872.211" y="108" text-anchor="middle" font-weight="600" font-size="20.00" fill="white">处理拍数</text>
+<rect x="26" y="133" width="245.474" height="54" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="148.737" y="167" text-anchor="middle" font-weight="600" font-size="20.00" fill="#155b9d">512 位</text>
+<rect x="275.474" y="133" width="494.947" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="522.947" y="167" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">一次覆盖位 0 至 511</text>
+<rect x="774.421" y="133" width="195.579" height="54" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="872.211" y="167" text-anchor="middle" font-weight="600" font-size="20.00" fill="#04736a">1</text>
+<rect x="26" y="192" width="245.474" height="54" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="148.737" y="226" text-anchor="middle" font-weight="600" font-size="20.00" fill="#155b9d">256 位</text>
+<rect x="275.474" y="192" width="494.947" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="522.947" y="226" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">低半部、高半部</text>
+<rect x="774.421" y="192" width="195.579" height="54" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="872.211" y="226" text-anchor="middle" font-weight="600" font-size="20.00" fill="#04736a">2</text>
+<rect x="26" y="251" width="245.474" height="54" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="148.737" y="285" text-anchor="middle" font-weight="600" font-size="20.00" fill="#155b9d">128 位</text>
+<rect x="275.474" y="251" width="494.947" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="522.947" y="285" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">四段，各 128 位</text>
+<rect x="774.421" y="251" width="195.579" height="54" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="872.211" y="285" text-anchor="middle" font-weight="600" font-size="20.00" fill="#04736a">4</text>
+<path d="M26 317H974" stroke="#d5e1ed" stroke-width="1.5"/>
+<text x="30" y="350.65" text-anchor="start" font-weight="400" font-size="19.00" fill="#49637a">假定每拍处理一段且各元素相互独立。数据通路位宽不直接决定物理寄存器组织。</text>
+</g></svg>

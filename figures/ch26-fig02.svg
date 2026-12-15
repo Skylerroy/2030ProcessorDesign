@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="689" viewBox="0 0 1000 689" role="img" aria-labelledby="title"><title id="title">组内依赖 · 每个源只查找更老的目的编号</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#49637a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="26" y="23" width="7" height="29" rx="2" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="48" y="46.45" text-anchor="start" font-weight="600" font-size="27.00" fill="#152e46">组内依赖 · 每个源只查找更老的目的编号</text>
+<text x="970" y="42.95" text-anchor="end" font-weight="600" font-size="17.00" fill="#49637a">26 / 02</text>
+<text x="156.5" y="101.3" text-anchor="middle" font-weight="600" font-size="18.00" fill="#49637a">I0 目的</text>
+<text x="231.5" y="101.3" text-anchor="middle" font-weight="600" font-size="18.00" fill="#49637a">I1 目的</text>
+<text x="306.5" y="101.3" text-anchor="middle" font-weight="600" font-size="18.00" fill="#49637a">I2 目的</text>
+<text x="381.5" y="101.3" text-anchor="middle" font-weight="600" font-size="18.00" fill="#49637a">I3 目的</text>
+<text x="456.5" y="101.3" text-anchor="middle" font-weight="600" font-size="18.00" fill="#49637a">I4 目的</text>
+<text x="101" y="146.71" text-anchor="end" font-weight="600" font-size="17.74" fill="#152e46">I1 · S0</text>
+<rect x="119" y="116" width="71" height="45" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="154.5" y="144.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#04736a">=</text>
+<rect x="194" y="116" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="229.5" y="144.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">·</text>
+<rect x="269" y="116" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="304.5" y="144.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">·</text>
+<rect x="344" y="116" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="379.5" y="144.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">·</text>
+<rect x="419" y="116" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="454.5" y="144.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">·</text>
+<text x="101" y="195.71" text-anchor="end" font-weight="600" font-size="17.74" fill="#152e46">I1 · S1</text>
+<rect x="119" y="165" width="71" height="45" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="154.5" y="193.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#04736a">=</text>
+<rect x="194" y="165" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="229.5" y="193.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">·</text>
+<rect x="269" y="165" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="304.5" y="193.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">·</text>
+<rect x="344" y="165" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="379.5" y="193.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">·</text>
+<rect x="419" y="165" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="454.5" y="193.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">·</text>
+<text x="101" y="244.71" text-anchor="end" font-weight="600" font-size="17.74" fill="#152e46">I2 · S0</text>
+<rect x="119" y="214" width="71" height="45" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="154.5" y="242.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#04736a">=</text>
+<rect x="194" y="214" width="71" height="45" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="229.5" y="242.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#04736a">=</text>
+<rect x="269" y="214" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="304.5" y="242.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">·</text>
+<rect x="344" y="214" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="379.5" y="242.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">·</text>
+<rect x="419" y="214" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="454.5" y="242.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">·</text>
+<text x="101" y="293.71" text-anchor="end" font-weight="600" font-size="17.74" fill="#152e46">I2 · S1</text>
+<rect x="119" y="263" width="71" height="45" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="154.5" y="291.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#04736a">=</text>
+<rect x="194" y="263" width="71" height="45" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="229.5" y="291.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#04736a">=</text>
+<rect x="269" y="263" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="304.5" y="291.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">·</text>
+<rect x="344" y="263" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="379.5" y="291.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">·</text>
+<rect x="419" y="263" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="454.5" y="291.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">·</text>
+<text x="101" y="342.71" text-anchor="end" font-weight="600" font-size="17.74" fill="#152e46">I3 · S0</text>
+<rect x="119" y="312" width="71" height="45" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="154.5" y="340.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#04736a">=</text>
+<rect x="194" y="312" width="71" height="45" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="229.5" y="340.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#04736a">=</text>
+<rect x="269" y="312" width="71" height="45" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="304.5" y="340.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#04736a">=</text>
+<rect x="344" y="312" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="379.5" y="340.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">·</text>
+<rect x="419" y="312" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="454.5" y="340.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">·</text>
+<text x="101" y="391.71" text-anchor="end" font-weight="600" font-size="17.74" fill="#152e46">I3 · S1</text>
+<rect x="119" y="361" width="71" height="45" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="154.5" y="389.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#04736a">=</text>
+<rect x="194" y="361" width="71" height="45" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="229.5" y="389.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#04736a">=</text>
+<rect x="269" y="361" width="71" height="45" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="304.5" y="389.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#04736a">=</text>
+<rect x="344" y="361" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="379.5" y="389.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">·</text>
+<rect x="419" y="361" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="454.5" y="389.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">·</text>
+<text x="101" y="440.71" text-anchor="end" font-weight="600" font-size="17.74" fill="#152e46">I4 · S0</text>
+<rect x="119" y="410" width="71" height="45" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="154.5" y="438.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#04736a">=</text>
+<rect x="194" y="410" width="71" height="45" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="229.5" y="438.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#04736a">=</text>
+<rect x="269" y="410" width="71" height="45" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="304.5" y="438.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#04736a">=</text>
+<rect x="344" y="410" width="71" height="45" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="379.5" y="438.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#04736a">=</text>
+<rect x="419" y="410" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="454.5" y="438.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">·</text>
+<text x="101" y="489.71" text-anchor="end" font-weight="600" font-size="17.74" fill="#152e46">I4 · S1</text>
+<rect x="119" y="459" width="71" height="45" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="154.5" y="487.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#04736a">=</text>
+<rect x="194" y="459" width="71" height="45" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="229.5" y="487.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#04736a">=</text>
+<rect x="269" y="459" width="71" height="45" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="304.5" y="487.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#04736a">=</text>
+<rect x="344" y="459" width="71" height="45" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="379.5" y="487.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#04736a">=</text>
+<rect x="419" y="459" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="454.5" y="487.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">·</text>
+<text x="101" y="538.71" text-anchor="end" font-weight="600" font-size="17.74" fill="#152e46">I5 · S0</text>
+<rect x="119" y="508" width="71" height="45" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="154.5" y="536.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#04736a">=</text>
+<rect x="194" y="508" width="71" height="45" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="229.5" y="536.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#04736a">=</text>
+<rect x="269" y="508" width="71" height="45" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="304.5" y="536.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#04736a">=</text>
+<rect x="344" y="508" width="71" height="45" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="379.5" y="536.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#04736a">=</text>
+<rect x="419" y="508" width="71" height="45" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="454.5" y="536.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#04736a">=</text>
+<text x="101" y="587.71" text-anchor="end" font-weight="600" font-size="17.74" fill="#152e46">I5 · S1</text>
+<rect x="119" y="557" width="71" height="45" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="154.5" y="585.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#04736a">=</text>
+<rect x="194" y="557" width="71" height="45" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="229.5" y="585.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#04736a">=</text>
+<rect x="269" y="557" width="71" height="45" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="304.5" y="585.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#04736a">=</text>
+<rect x="344" y="557" width="71" height="45" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="379.5" y="585.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#04736a">=</text>
+<rect x="419" y="557" width="71" height="45" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="454.5" y="585.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#04736a">=</text>
+<text x="708" y="140" text-anchor="start" font-weight="600" font-size="20.00" fill="#155b9d">每条两个源</text>
+<text x="708" y="170.3" text-anchor="start" font-weight="400" font-size="18.00" fill="#49637a">I0 无须搜索本组。</text>
+<text x="708" y="222" text-anchor="start" font-weight="600" font-size="20.00" fill="#155b9d">比较次数</text>
+<text x="708" y="252.3" text-anchor="start" font-weight="400" font-size="18.00" fill="#49637a">2 + 4 + 6 + 8 + 10 = 30</text>
+<text x="708" y="304" text-anchor="start" font-weight="600" font-size="20.00" fill="#155b9d">比较位宽</text>
+<text x="708" y="334.3" text-anchor="start" font-weight="400" font-size="18.00" fill="#49637a">32 个逻辑编号需要 5 位。</text>
+<path d="M26 634H974" stroke="#d5e1ed" stroke-width="1.5"/>
+<text x="30" y="667.65" text-anchor="start" font-weight="400" font-size="19.00" fill="#49637a">绿色格代表实际比较器，灰色格不需要比较。</text>
+</g></svg>

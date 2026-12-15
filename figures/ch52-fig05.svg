@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="510" viewBox="0 0 1000 510" role="img" aria-labelledby="title"><title id="title">EPYC 9006 · 同一插槽内的双 IOD 连接</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#49637a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="26" y="23" width="7" height="29" rx="2" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="48" y="46.45" text-anchor="start" font-weight="600" font-size="27.00" fill="#152e46">EPYC 9006 · 同一插槽内的双 IOD 连接</text>
+<text x="970" y="42.95" text-anchor="end" font-weight="600" font-size="17.00" fill="#49637a">52 / 05</text>
+<rect x="25" y="83" width="182" height="82" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="116" y="117.49" text-anchor="middle" font-weight="600" font-size="21.00" fill="#155b9d">CCD A</text>
+<text x="116" y="144.549" text-anchor="middle" font-weight="400" font-size="19.11" fill="#155b9d">核与共享 L3</text>
+<path d="M116 170 L116 232" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)" marker-start="url(#head)"/>
+<text x="156" y="206.95" text-anchor="middle" font-weight="600" font-size="17.00" fill="#49637a">GMI</text>
+<rect x="228" y="83" width="182" height="82" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="319" y="117.49" text-anchor="middle" font-weight="600" font-size="21.00" fill="#155b9d">CCD B</text>
+<text x="319" y="144.549" text-anchor="middle" font-weight="400" font-size="19.11" fill="#155b9d">核与共享 L3</text>
+<path d="M319 170 L319 232" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)" marker-start="url(#head)"/>
+<text x="359" y="206.95" text-anchor="middle" font-weight="600" font-size="17.00" fill="#49637a">GMI</text>
+<rect x="590" y="83" width="182" height="82" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="681" y="117.49" text-anchor="middle" font-weight="600" font-size="21.00" fill="#155b9d">CCD C</text>
+<text x="681" y="144.549" text-anchor="middle" font-weight="400" font-size="19.11" fill="#155b9d">核与共享 L3</text>
+<path d="M681 170 L681 232" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)" marker-start="url(#head)"/>
+<text x="721" y="206.95" text-anchor="middle" font-weight="600" font-size="17.00" fill="#49637a">GMI</text>
+<rect x="793" y="83" width="182" height="82" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="884" y="117.49" text-anchor="middle" font-weight="600" font-size="21.00" fill="#155b9d">CCD D</text>
+<text x="884" y="144.549" text-anchor="middle" font-weight="400" font-size="19.11" fill="#155b9d">核与共享 L3</text>
+<path d="M884 170 L884 232" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)" marker-start="url(#head)"/>
+<text x="924" y="206.95" text-anchor="middle" font-weight="600" font-size="17.00" fill="#49637a">GMI</text>
+<rect x="25" y="236" width="385" height="74" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="217.5" y="266.49" text-anchor="middle" font-weight="600" font-size="21.00" fill="#04736a">IOD 0</text>
+<text x="217.5" y="293.548" text-anchor="middle" font-weight="400" font-size="19.11" fill="#04736a">内存控制器与 I/O</text>
+<path d="M217 315 L217 368" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)" marker-start="url(#head)"/>
+<rect x="25" y="372" width="385" height="54" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="217.5" y="406.35" text-anchor="middle" font-weight="600" font-size="21.00" fill="#152e46">DDR5 通道组 0</text>
+<rect x="590" y="236" width="385" height="74" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="782.5" y="266.49" text-anchor="middle" font-weight="600" font-size="21.00" fill="#04736a">IOD 1</text>
+<text x="782.5" y="293.548" text-anchor="middle" font-weight="400" font-size="19.11" fill="#04736a">内存控制器与 I/O</text>
+<path d="M782 315 L782 368" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)" marker-start="url(#head)"/>
+<rect x="590" y="372" width="385" height="54" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="782.5" y="406.35" text-anchor="middle" font-weight="600" font-size="21.00" fill="#152e46">DDR5 通道组 1</text>
+<path d="M415 274 L585 274" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)" marker-start="url(#head)"/>
+<text x="500" y="251.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#9a4c13">封装内互连</text>
+<path d="M26 455H974" stroke="#d5e1ed" stroke-width="1.5"/>
+<text x="30" y="488.65" text-anchor="start" font-weight="400" font-size="19.00" fill="#49637a">仅画出 4 个 CCD。若最新数据由 C 提供给 A，返回路径依次经过 IOD 1、IOD 0。</text>
+</g></svg>

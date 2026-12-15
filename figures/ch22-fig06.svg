@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="351" viewBox="0 0 1000 351" role="img" aria-labelledby="title"><title id="title">并行长度解码 · 从候选长度选择指令起点</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#49637a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="26" y="23" width="7" height="29" rx="2" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="48" y="46.45" text-anchor="start" font-weight="600" font-size="27.00" fill="#152e46">并行长度解码 · 从候选长度选择指令起点</text>
+<text x="970" y="42.95" text-anchor="end" font-weight="600" font-size="17.00" fill="#49637a">22 / 06</text>
+<text x="26" y="107" text-anchor="start" font-weight="600" font-size="20.00" fill="#152e46">字节位置</text>
+<rect x="190" y="74" width="45.25" height="52" rx="8" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="212.625" y="106.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="white">0</text>
+<rect x="239.25" y="74" width="45.25" height="52" rx="8" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="261.875" y="106.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="white">1</text>
+<rect x="288.5" y="74" width="45.25" height="52" rx="8" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="311.125" y="106.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="white">2</text>
+<rect x="337.75" y="74" width="45.25" height="52" rx="8" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="360.375" y="106.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="white">3</text>
+<rect x="387" y="74" width="45.25" height="52" rx="8" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="409.625" y="106.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="white">4</text>
+<rect x="436.25" y="74" width="45.25" height="52" rx="8" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="458.875" y="106.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="white">5</text>
+<rect x="485.5" y="74" width="45.25" height="52" rx="8" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="508.125" y="106.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="white">6</text>
+<rect x="534.75" y="74" width="45.25" height="52" rx="8" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="557.375" y="106.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="white">7</text>
+<rect x="584" y="74" width="45.25" height="52" rx="8" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="606.625" y="106.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="white">8</text>
+<rect x="633.25" y="74" width="45.25" height="52" rx="8" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="655.875" y="106.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="white">9</text>
+<rect x="682.5" y="74" width="45.25" height="52" rx="8" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="705.125" y="106.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="white">10</text>
+<rect x="731.75" y="74" width="45.25" height="52" rx="8" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="754.375" y="106.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="white">11</text>
+<rect x="781" y="74" width="45.25" height="52" rx="8" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="803.625" y="106.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="white">12</text>
+<rect x="830.25" y="74" width="45.25" height="52" rx="8" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="852.875" y="106.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="white">13</text>
+<rect x="879.5" y="74" width="45.25" height="52" rx="8" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="902.125" y="106.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="white">14</text>
+<rect x="928.75" y="74" width="45.25" height="52" rx="8" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="951.375" y="106.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="white">15</text>
+<text x="26" y="172" text-anchor="start" font-weight="600" font-size="20.00" fill="#152e46">候选长度</text>
+<rect x="190" y="139" width="45.25" height="52" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="212.625" y="171.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#04736a">3</text>
+<rect x="239.25" y="139" width="45.25" height="52" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="261.875" y="171.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#152e46">2</text>
+<rect x="288.5" y="139" width="45.25" height="52" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="311.125" y="171.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#152e46">1</text>
+<rect x="337.75" y="139" width="45.25" height="52" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="360.375" y="171.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#04736a">4</text>
+<rect x="387" y="139" width="45.25" height="52" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="409.625" y="171.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#152e46">2</text>
+<rect x="436.25" y="139" width="45.25" height="52" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="458.875" y="171.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#152e46">1</text>
+<rect x="485.5" y="139" width="45.25" height="52" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="508.125" y="171.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#152e46">1</text>
+<rect x="534.75" y="139" width="45.25" height="52" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="557.375" y="171.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#04736a">2</text>
+<rect x="584" y="139" width="45.25" height="52" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="606.625" y="171.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#152e46">1</text>
+<rect x="633.25" y="139" width="45.25" height="52" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="655.875" y="171.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#04736a">3</text>
+<rect x="682.5" y="139" width="45.25" height="52" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="705.125" y="171.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#152e46">2</text>
+<rect x="731.75" y="139" width="45.25" height="52" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="754.375" y="171.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#152e46">1</text>
+<rect x="781" y="139" width="45.25" height="52" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="803.625" y="171.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#04736a">4</text>
+<rect x="830.25" y="139" width="45.25" height="52" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="852.875" y="171.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#152e46">1</text>
+<rect x="879.5" y="139" width="45.25" height="52" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="902.125" y="171.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#152e46">2</text>
+<rect x="928.75" y="139" width="45.25" height="52" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="951.375" y="171.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#152e46">1</text>
+<text x="26" y="237" text-anchor="start" font-weight="600" font-size="20.00" fill="#152e46">实际起点</text>
+<rect x="190" y="204" width="45.25" height="52" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="212.625" y="236.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#155b9d">0</text>
+<rect x="239.25" y="204" width="45.25" height="52" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="261.875" y="236.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#152e46">·</text>
+<rect x="288.5" y="204" width="45.25" height="52" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="311.125" y="236.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#152e46">·</text>
+<rect x="337.75" y="204" width="45.25" height="52" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="360.375" y="236.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#155b9d">3</text>
+<rect x="387" y="204" width="45.25" height="52" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="409.625" y="236.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#152e46">·</text>
+<rect x="436.25" y="204" width="45.25" height="52" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="458.875" y="236.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#152e46">·</text>
+<rect x="485.5" y="204" width="45.25" height="52" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="508.125" y="236.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#152e46">·</text>
+<rect x="534.75" y="204" width="45.25" height="52" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="557.375" y="236.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#155b9d">7</text>
+<rect x="584" y="204" width="45.25" height="52" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="606.625" y="236.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#152e46">·</text>
+<rect x="633.25" y="204" width="45.25" height="52" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="655.875" y="236.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#155b9d">9</text>
+<rect x="682.5" y="204" width="45.25" height="52" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="705.125" y="236.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#152e46">·</text>
+<rect x="731.75" y="204" width="45.25" height="52" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="754.375" y="236.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#152e46">·</text>
+<rect x="781" y="204" width="45.25" height="52" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="803.625" y="236.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#155b9d">12</text>
+<rect x="830.25" y="204" width="45.25" height="52" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="852.875" y="236.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#152e46">·</text>
+<rect x="879.5" y="204" width="45.25" height="52" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="902.125" y="236.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#152e46">·</text>
+<rect x="928.75" y="204" width="45.25" height="52" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="951.375" y="236.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#152e46">·</text>
+<path d="M26 296H974" stroke="#d5e1ed" stroke-width="1.5"/>
+<text x="30" y="329.65" text-anchor="start" font-weight="400" font-size="19.00" fill="#49637a">假设已知起点为 0。依次加上选中的长度 3、4、2、3、4，下一块从位置 16 开始。</text>
+</g></svg>

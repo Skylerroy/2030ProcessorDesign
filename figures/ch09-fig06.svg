@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="431" viewBox="0 0 1000 431" role="img" aria-labelledby="title"><title id="title">MOESI · 由 O 态持有回写责任</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#49637a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="26" y="23" width="7" height="29" rx="2" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="48" y="46.45" text-anchor="start" font-weight="600" font-size="27.00" fill="#152e46">MOESI · 由 O 态持有回写责任</text>
+<text x="970" y="42.95" text-anchor="end" font-weight="600" font-size="17.00" fill="#49637a">9 / 06</text>
+<rect x="26" y="74" width="296.952" height="54" rx="4" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="174.476" y="108" text-anchor="middle" font-weight="600" font-size="20.00" fill="white">事件</text>
+<rect x="326.952" y="74" width="146.476" height="54" rx="4" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="400.19" y="108" text-anchor="middle" font-weight="600" font-size="20.00" fill="white">核 A</text>
+<rect x="477.429" y="74" width="146.476" height="54" rx="4" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="550.667" y="108" text-anchor="middle" font-weight="600" font-size="20.00" fill="white">核 B</text>
+<rect x="627.905" y="74" width="342.095" height="54" rx="4" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="798.952" y="108" text-anchor="middle" font-weight="600" font-size="20.00" fill="white">最新数据由谁负责</text>
+<rect x="26" y="133" width="296.952" height="54" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="174.476" y="167" text-anchor="middle" font-weight="600" font-size="20.00" fill="#155b9d">A 修改数据</text>
+<rect x="326.952" y="133" width="146.476" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="400.19" y="167" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">M</text>
+<rect x="477.429" y="133" width="146.476" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="550.667" y="167" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">I</text>
+<rect x="627.905" y="133" width="342.095" height="54" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="798.952" y="167" text-anchor="middle" font-weight="600" font-size="20.00" fill="#04736a">A</text>
+<rect x="26" y="192" width="296.952" height="54" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="174.476" y="226" text-anchor="middle" font-weight="600" font-size="20.00" fill="#155b9d">B 发起共享读</text>
+<rect x="326.952" y="192" width="146.476" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="400.19" y="226" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">O</text>
+<rect x="477.429" y="192" width="146.476" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="550.667" y="226" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">S</text>
+<rect x="627.905" y="192" width="342.095" height="54" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="798.952" y="226" text-anchor="middle" font-weight="600" font-size="20.00" fill="#04736a">A 向 B 供数</text>
+<rect x="26" y="251" width="296.952" height="54" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="174.476" y="285" text-anchor="middle" font-weight="600" font-size="20.00" fill="#155b9d">B 获得独占并写入</text>
+<rect x="326.952" y="251" width="146.476" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="400.19" y="285" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">I</text>
+<rect x="477.429" y="251" width="146.476" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="550.667" y="285" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">M</text>
+<rect x="627.905" y="251" width="342.095" height="54" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="798.952" y="285" text-anchor="middle" font-weight="600" font-size="20.00" fill="#04736a">B</text>
+<rect x="26" y="310" width="296.952" height="54" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="174.476" y="344" text-anchor="middle" font-weight="600" font-size="20.00" fill="#155b9d">B 驱逐并完成回写</text>
+<rect x="326.952" y="310" width="146.476" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="400.19" y="344" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">I</text>
+<rect x="477.429" y="310" width="146.476" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="550.667" y="344" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">I</text>
+<rect x="627.905" y="310" width="342.095" height="54" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="798.952" y="344" text-anchor="middle" font-weight="600" font-size="20.00" fill="#04736a">下级存储</text>
+<path d="M26 376H974" stroke="#d5e1ed" stroke-width="1.5"/>
+<text x="30" y="409.65" text-anchor="start" font-weight="400" font-size="19.00" fill="#49637a">O 与 S 可以同时存在。其他核读到最新值时，下级副本仍可能过期。</text>
+</g></svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270" role="img" aria-labelledby="title"><title id="title">数据捕捉结构 · 从队列表项直接读出操作数</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#49637a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="26" y="23" width="7" height="29" rx="2" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="48" y="46.45" text-anchor="start" font-weight="600" font-size="27.00" fill="#152e46">数据捕捉结构 · 从队列表项直接读出操作数</text>
+<text x="970" y="42.95" text-anchor="end" font-weight="600" font-size="17.00" fill="#49637a">28 / 07</text>
+<text x="28" y="125" text-anchor="start" font-weight="600" font-size="20.00" fill="#152e46">发射路径</text>
+<rect x="174" y="76" width="244" height="85" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="296" y="111.99" text-anchor="middle" font-weight="600" font-size="21.00" fill="#155b9d">唤醒</text>
+<text x="296" y="139.049" text-anchor="middle" font-weight="400" font-size="19.11" fill="#155b9d">匹配并接收值</text>
+<path d="M422 118.5 L448 118.5" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="452" y="76" width="244" height="85" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="574" y="111.99" text-anchor="middle" font-weight="600" font-size="21.00" fill="#152e46">选择与队列读出</text>
+<text x="574" y="139.049" text-anchor="middle" font-weight="400" font-size="19.11" fill="#152e46">取得操作数</text>
+<path d="M700 118.5 L726 118.5" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="730" y="76" width="244" height="85" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="852" y="111.99" text-anchor="middle" font-weight="600" font-size="21.00" fill="#04736a">执行</text>
+<text x="852" y="139.049" text-anchor="middle" font-weight="400" font-size="19.11" fill="#04736a">产生结果</text>
+<path d="M26 215H974" stroke="#d5e1ed" stroke-width="1.5"/>
+<text x="30" y="248.65" text-anchor="start" font-weight="400" font-size="19.00" fill="#49637a">与非数据捕捉方案相比，这条路径不再单独访问 PRF，代价是发射队列条目更宽。</text>
+</g></svg>

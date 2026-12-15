@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="406" viewBox="0 0 1000 406" role="img" aria-labelledby="title"><title id="title">6T SRAM · 交叉耦合与差分位线</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#49637a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="26" y="23" width="7" height="29" rx="2" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="48" y="46.45" text-anchor="start" font-weight="600" font-size="27.00" fill="#152e46">6T SRAM · 交叉耦合与差分位线</text>
+<text x="970" y="42.95" text-anchor="end" font-weight="600" font-size="17.00" fill="#49637a">3 / 06</text>
+<rect x="308" y="79" width="384" height="66" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="500" y="119.35" text-anchor="middle" font-weight="600" font-size="21.00" fill="#155b9d">反相器 1　·　P1 与 N1</text>
+<rect x="308" y="231" width="384" height="66" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="500" y="271.35" text-anchor="middle" font-weight="600" font-size="21.00" fill="#155b9d">反相器 2　·　P2 与 N2</text>
+<path d="M308 112 H260 V264 H308 M692 264 H740 V112 H692" fill="none" stroke="#152e46" stroke-width="3" marker-end="url(#head)"/>
+<circle cx="260" cy="188" r="5" fill="#04736a"/>
+<text x="260" y="168.35" text-anchor="middle" font-weight="600" font-size="21.00" fill="#04736a">Q̅</text>
+<circle cx="740" cy="188" r="5" fill="#04736a"/>
+<text x="740" y="168.35" text-anchor="middle" font-weight="600" font-size="21.00" fill="#04736a">Q</text>
+<rect x="62" y="155" width="142" height="67" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="133" y="182.92" text-anchor="middle" font-weight="600" font-size="18.00" fill="#04736a">N3</text>
+<text x="133" y="206.113" text-anchor="middle" font-weight="400" font-size="16.38" fill="#04736a">访问管</text>
+<path d="M133 102 L133 149" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<text x="133" y="89.95" text-anchor="middle" font-weight="400" font-size="17.00" fill="#49637a">WL</text>
+<text x="133" y="285" text-anchor="middle" font-weight="600" font-size="20.00" fill="#155b9d">BL̅</text>
+<path d="M133 251 L133 228" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)" marker-start="url(#head)"/>
+<rect x="796" y="155" width="142" height="67" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="867" y="182.92" text-anchor="middle" font-weight="600" font-size="18.00" fill="#04736a">N4</text>
+<text x="867" y="206.113" text-anchor="middle" font-weight="400" font-size="16.38" fill="#04736a">访问管</text>
+<path d="M867 102 L867 149" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<text x="867" y="89.95" text-anchor="middle" font-weight="400" font-size="17.00" fill="#49637a">WL</text>
+<text x="867" y="285" text-anchor="middle" font-weight="600" font-size="20.00" fill="#155b9d">BL</text>
+<path d="M867 251 L867 228" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)" marker-start="url(#head)"/>
+<path d="M209 188 L255 188" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)" marker-start="url(#head)"/>
+<path d="M745 188 L791 188" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)" marker-start="url(#head)"/>
+<text x="500" y="193.65" text-anchor="middle" font-weight="400" font-size="19.00" fill="#49637a">互补存储节点</text>
+<path d="M26 351H974" stroke="#d5e1ed" stroke-width="1.5"/>
+<text x="30" y="384.65" text-anchor="start" font-weight="400" font-size="19.00" fill="#49637a">WL 控制两个访问管。反相器 1 的输出 Q 接到反相器 2 的输入，反向反馈维持状态。</text>
+</g></svg>

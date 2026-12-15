@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="468" viewBox="0 0 1000 468" role="img" aria-labelledby="title"><title id="title">EPYC 9654 · 12 个计算裸片连接一个 I/O 裸片</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#49637a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="26" y="23" width="7" height="29" rx="2" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="48" y="46.45" text-anchor="start" font-weight="600" font-size="27.00" fill="#152e46">EPYC 9654 · 12 个计算裸片连接一个 I/O 裸片</text>
+<text x="970" y="42.95" text-anchor="end" font-weight="600" font-size="17.00" fill="#49637a">52 / 04</text>
+<rect x="28" y="77" width="148" height="73" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="102" y="107.61" text-anchor="middle" font-weight="600" font-size="19.00" fill="#155b9d">CCD 0</text>
+<text x="102" y="132.091" text-anchor="middle" font-weight="400" font-size="17.29" fill="#155b9d">8 核 · 32 MB</text>
+<path d="M102 154 L102 199" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)" marker-start="url(#head)"/>
+<rect x="187" y="77" width="148" height="73" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="261" y="107.61" text-anchor="middle" font-weight="600" font-size="19.00" fill="#155b9d">CCD 1</text>
+<text x="261" y="132.091" text-anchor="middle" font-weight="400" font-size="17.29" fill="#155b9d">8 核 · 32 MB</text>
+<path d="M261 154 L261 199" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)" marker-start="url(#head)"/>
+<rect x="346" y="77" width="148" height="73" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="420" y="107.61" text-anchor="middle" font-weight="600" font-size="19.00" fill="#155b9d">CCD 2</text>
+<text x="420" y="132.091" text-anchor="middle" font-weight="400" font-size="17.29" fill="#155b9d">8 核 · 32 MB</text>
+<path d="M420 154 L420 199" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)" marker-start="url(#head)"/>
+<rect x="505" y="77" width="148" height="73" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="579" y="107.61" text-anchor="middle" font-weight="600" font-size="19.00" fill="#155b9d">CCD 3</text>
+<text x="579" y="132.091" text-anchor="middle" font-weight="400" font-size="17.29" fill="#155b9d">8 核 · 32 MB</text>
+<path d="M579 154 L579 199" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)" marker-start="url(#head)"/>
+<rect x="664" y="77" width="148" height="73" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="738" y="107.61" text-anchor="middle" font-weight="600" font-size="19.00" fill="#155b9d">CCD 4</text>
+<text x="738" y="132.091" text-anchor="middle" font-weight="400" font-size="17.29" fill="#155b9d">8 核 · 32 MB</text>
+<path d="M738 154 L738 199" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)" marker-start="url(#head)"/>
+<rect x="823" y="77" width="148" height="73" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="897" y="107.61" text-anchor="middle" font-weight="600" font-size="19.00" fill="#155b9d">CCD 5</text>
+<text x="897" y="132.091" text-anchor="middle" font-weight="400" font-size="17.29" fill="#155b9d">8 核 · 32 MB</text>
+<path d="M897 154 L897 199" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)" marker-start="url(#head)"/>
+<rect x="28" y="319" width="148" height="73" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="102" y="349.61" text-anchor="middle" font-weight="600" font-size="19.00" fill="#155b9d">CCD 6</text>
+<text x="102" y="374.091" text-anchor="middle" font-weight="400" font-size="17.29" fill="#155b9d">8 核 · 32 MB</text>
+<path d="M102 315 L102 269" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)" marker-start="url(#head)"/>
+<rect x="187" y="319" width="148" height="73" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="261" y="349.61" text-anchor="middle" font-weight="600" font-size="19.00" fill="#155b9d">CCD 7</text>
+<text x="261" y="374.091" text-anchor="middle" font-weight="400" font-size="17.29" fill="#155b9d">8 核 · 32 MB</text>
+<path d="M261 315 L261 269" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)" marker-start="url(#head)"/>
+<rect x="346" y="319" width="148" height="73" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="420" y="349.61" text-anchor="middle" font-weight="600" font-size="19.00" fill="#155b9d">CCD 8</text>
+<text x="420" y="374.091" text-anchor="middle" font-weight="400" font-size="17.29" fill="#155b9d">8 核 · 32 MB</text>
+<path d="M420 315 L420 269" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)" marker-start="url(#head)"/>
+<rect x="505" y="319" width="148" height="73" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="579" y="349.61" text-anchor="middle" font-weight="600" font-size="19.00" fill="#155b9d">CCD 9</text>
+<text x="579" y="374.091" text-anchor="middle" font-weight="400" font-size="17.29" fill="#155b9d">8 核 · 32 MB</text>
+<path d="M579 315 L579 269" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)" marker-start="url(#head)"/>
+<rect x="664" y="319" width="148" height="73" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="738" y="349.61" text-anchor="middle" font-weight="600" font-size="19.00" fill="#155b9d">CCD 10</text>
+<text x="738" y="374.091" text-anchor="middle" font-weight="400" font-size="17.29" fill="#155b9d">8 核 · 32 MB</text>
+<path d="M738 315 L738 269" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)" marker-start="url(#head)"/>
+<rect x="823" y="319" width="148" height="73" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="897" y="349.61" text-anchor="middle" font-weight="600" font-size="19.00" fill="#155b9d">CCD 11</text>
+<text x="897" y="374.091" text-anchor="middle" font-weight="400" font-size="17.29" fill="#155b9d">8 核 · 32 MB</text>
+<path d="M897 315 L897 269" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)" marker-start="url(#head)"/>
+<rect x="28" y="203" width="943" height="62" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="499.5" y="241.35" text-anchor="middle" font-weight="600" font-size="21.00" fill="#04736a">IOD　·　12 个 DDR5 通道、PCIe 与一致性管理</text>
+<path d="M26 413H974" stroke="#d5e1ed" stroke-width="1.5"/>
+<text x="30" y="446.65" text-anchor="start" font-weight="400" font-size="19.00" fill="#49637a">每个 CCD 独立接入 IOD。合计 96 核、384 MB L3，L3 容量按每个 CCX 分别共享。</text>
+</g></svg>

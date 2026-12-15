@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="437" viewBox="0 0 1000 437" role="img" aria-labelledby="title"><title id="title">Panther Lake PTL-H484 · 两个核簇的缓存边界</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#49637a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="26" y="23" width="7" height="29" rx="2" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="48" y="46.45" text-anchor="start" font-weight="600" font-size="27.00" fill="#152e46">Panther Lake PTL-H484 · 两个核簇的缓存边界</text>
+<text x="970" y="42.95" text-anchor="end" font-weight="600" font-size="17.00" fill="#49637a">46 / 08</text>
+<rect x="24" y="77" width="710" height="278" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<rect x="750" y="77" width="226" height="278" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="379" y="119.7" text-anchor="middle" font-weight="600" font-size="22.00" fill="#155b9d">性能簇   ·   4P + 8E</text>
+<text x="863" y="119.7" text-anchor="middle" font-weight="600" font-size="22.00" fill="#04736a">低功耗簇</text>
+<rect x="42" y="145" width="214" height="96" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="149" y="186.49" text-anchor="middle" font-weight="600" font-size="21.00" fill="#155b9d">4 个 P 核</text>
+<text x="149" y="213.549" text-anchor="middle" font-weight="400" font-size="19.11" fill="#155b9d">每核 3 MB L2</text>
+<path d="M149 244 L149 275" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)" marker-start="url(#head)"/>
+<rect x="272" y="145" width="214" height="96" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="379" y="186.49" text-anchor="middle" font-weight="600" font-size="21.00" fill="#155b9d">4 个 E 核</text>
+<text x="379" y="213.549" text-anchor="middle" font-weight="400" font-size="19.11" fill="#155b9d">共享 4 MB L2</text>
+<path d="M379 244 L379 275" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)" marker-start="url(#head)"/>
+<rect x="502" y="145" width="214" height="96" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="609" y="186.49" text-anchor="middle" font-weight="600" font-size="21.00" fill="#155b9d">另 4 个 E 核</text>
+<text x="609" y="213.549" text-anchor="middle" font-weight="400" font-size="19.11" fill="#155b9d">共享 4 MB L2</text>
+<path d="M609 244 L609 275" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)" marker-start="url(#head)"/>
+<rect x="765" y="145" width="196" height="96" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="863" y="186.49" text-anchor="middle" font-weight="600" font-size="21.00" fill="#04736a">4 个 LP E 核</text>
+<text x="863" y="213.549" text-anchor="middle" font-weight="400" font-size="19.11" fill="#04736a">共享 4 MB L2</text>
+<rect x="42" y="279" width="674" height="56" rx="8" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="379" y="314.35" text-anchor="middle" font-weight="600" font-size="21.00" fill="white">性能簇共享 L3</text>
+<text x="863" y="313" text-anchor="middle" font-weight="600" font-size="20.00" fill="#04736a">簇内无 L3</text>
+<path d="M26 382H974" stroke="#d5e1ed" stroke-width="1.5"/>
+<text x="30" y="415.65" text-anchor="start" font-weight="400" font-size="19.00" fill="#49637a">同一核型不一定共享 L2。两个 E 核模块各有自己的 L2，均可访问性能簇的 L3。</text>
+</g></svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="416" viewBox="0 0 1000 416" role="img" aria-labelledby="title"><title id="title">压缩队列 · 单发射移位网络</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#49637a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="26" y="23" width="7" height="29" rx="2" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="48" y="46.45" text-anchor="start" font-weight="600" font-size="27.00" fill="#152e46">压缩队列 · 单发射移位网络</text>
+<text x="970" y="42.95" text-anchor="end" font-weight="600" font-size="17.00" fill="#49637a">27 / 10</text>
+<text x="26" y="107" text-anchor="start" font-weight="600" font-size="20.00" fill="#152e46">槽位</text>
+<rect x="190" y="74" width="153.6" height="52" rx="8" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="266.8" y="106.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="white">0</text>
+<rect x="347.6" y="74" width="153.6" height="52" rx="8" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="424.4" y="106.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="white">1</text>
+<rect x="505.2" y="74" width="153.6" height="52" rx="8" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="582" y="106.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="white">2</text>
+<rect x="662.8" y="74" width="153.6" height="52" rx="8" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="739.6" y="106.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="white">3</text>
+<rect x="820.4" y="74" width="153.6" height="52" rx="8" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="897.2" y="106.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="white">4</text>
+<text x="26" y="172" text-anchor="start" font-weight="600" font-size="20.00" fill="#152e46">B 发射后</text>
+<rect x="190" y="139" width="153.6" height="52" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="266.8" y="171.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#155b9d">A</text>
+<rect x="347.6" y="139" width="153.6" height="52" rx="8" fill="#fff1da" stroke="#efb974" stroke-width="1.4"/>
+<text x="424.4" y="171.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#9a4c13">空</text>
+<rect x="505.2" y="139" width="153.6" height="52" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="582" y="171.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#155b9d">C</text>
+<rect x="662.8" y="139" width="153.6" height="52" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="739.6" y="171.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#155b9d">D</text>
+<rect x="820.4" y="139" width="153.6" height="52" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="897.2" y="171.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#155b9d">E</text>
+<text x="26" y="237" text-anchor="start" font-weight="600" font-size="20.00" fill="#152e46">选择器输入</text>
+<rect x="190" y="204" width="153.6" height="52" rx="8" fill="#efeafb" stroke="#baa7df" stroke-width="1.4"/>
+<text x="266.8" y="236.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#61449c">保持</text>
+<rect x="347.6" y="204" width="153.6" height="52" rx="8" fill="#efeafb" stroke="#baa7df" stroke-width="1.4"/>
+<text x="424.4" y="236.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#61449c">取槽2</text>
+<rect x="505.2" y="204" width="153.6" height="52" rx="8" fill="#efeafb" stroke="#baa7df" stroke-width="1.4"/>
+<text x="582" y="236.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#61449c">取槽3</text>
+<rect x="662.8" y="204" width="153.6" height="52" rx="8" fill="#efeafb" stroke="#baa7df" stroke-width="1.4"/>
+<text x="739.6" y="236.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#61449c">取槽4</text>
+<rect x="820.4" y="204" width="153.6" height="52" rx="8" fill="#efeafb" stroke="#baa7df" stroke-width="1.4"/>
+<text x="897.2" y="236.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#61449c">置空</text>
+<text x="26" y="302" text-anchor="start" font-weight="600" font-size="20.00" fill="#152e46">压缩后</text>
+<rect x="190" y="269" width="153.6" height="52" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="266.8" y="301.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#04736a">A</text>
+<rect x="347.6" y="269" width="153.6" height="52" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="424.4" y="301.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#04736a">C</text>
+<rect x="505.2" y="269" width="153.6" height="52" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="582" y="301.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#04736a">D</text>
+<rect x="662.8" y="269" width="153.6" height="52" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="739.6" y="301.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#04736a">E</text>
+<rect x="820.4" y="269" width="153.6" height="52" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="897.2" y="301.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#152e46">·</text>
+<path d="M26 361H974" stroke="#d5e1ed" stroke-width="1.5"/>
+<text x="30" y="394.65" text-anchor="start" font-weight="400" font-size="19.00" fill="#49637a">每个目标槽位选择原值或后一槽位的值。多发射时需要支持更大的移动距离。</text>
+</g></svg>

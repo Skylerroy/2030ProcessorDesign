@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="493" viewBox="0 0 1000 493" role="img" aria-labelledby="title"><title id="title">6 路重命名 · 组内 RAW 检测</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#49637a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="26" y="23" width="7" height="29" rx="2" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="48" y="46.45" text-anchor="start" font-weight="600" font-size="27.00" fill="#152e46">6 路重命名 · 组内 RAW 检测</text>
+<text x="970" y="42.95" text-anchor="end" font-weight="600" font-size="17.00" fill="#49637a">26 / 03</text>
+<text x="156.5" y="101.3" text-anchor="middle" font-weight="600" font-size="18.00" fill="#49637a">I0 目的</text>
+<text x="231.5" y="101.3" text-anchor="middle" font-weight="600" font-size="18.00" fill="#49637a">I1 目的</text>
+<text x="306.5" y="101.3" text-anchor="middle" font-weight="600" font-size="18.00" fill="#49637a">I2 目的</text>
+<text x="381.5" y="101.3" text-anchor="middle" font-weight="600" font-size="18.00" fill="#49637a">I3 目的</text>
+<text x="456.5" y="101.3" text-anchor="middle" font-weight="600" font-size="18.00" fill="#49637a">I4 目的</text>
+<text x="531.5" y="101.3" text-anchor="middle" font-weight="600" font-size="18.00" fill="#49637a">I5 目的</text>
+<text x="101" y="146.8" text-anchor="end" font-weight="600" font-size="18.00" fill="#152e46">I0</text>
+<rect x="119" y="116" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="154.5" y="144.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">·</text>
+<rect x="194" y="116" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="229.5" y="144.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">·</text>
+<rect x="269" y="116" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="304.5" y="144.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">·</text>
+<rect x="344" y="116" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="379.5" y="144.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">·</text>
+<rect x="419" y="116" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="454.5" y="144.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">·</text>
+<rect x="494" y="116" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="529.5" y="144.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">·</text>
+<text x="101" y="195.8" text-anchor="end" font-weight="600" font-size="18.00" fill="#152e46">I1</text>
+<rect x="119" y="165" width="71" height="45" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="154.5" y="193.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#155b9d">2</text>
+<rect x="194" y="165" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="229.5" y="193.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">·</text>
+<rect x="269" y="165" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="304.5" y="193.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">·</text>
+<rect x="344" y="165" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="379.5" y="193.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">·</text>
+<rect x="419" y="165" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="454.5" y="193.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">·</text>
+<rect x="494" y="165" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="529.5" y="193.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">·</text>
+<text x="101" y="244.8" text-anchor="end" font-weight="600" font-size="18.00" fill="#152e46">I2</text>
+<rect x="119" y="214" width="71" height="45" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="154.5" y="242.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#155b9d">2</text>
+<rect x="194" y="214" width="71" height="45" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="229.5" y="242.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#155b9d">2</text>
+<rect x="269" y="214" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="304.5" y="242.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">·</text>
+<rect x="344" y="214" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="379.5" y="242.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">·</text>
+<rect x="419" y="214" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="454.5" y="242.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">·</text>
+<rect x="494" y="214" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="529.5" y="242.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">·</text>
+<text x="101" y="293.8" text-anchor="end" font-weight="600" font-size="18.00" fill="#152e46">I3</text>
+<rect x="119" y="263" width="71" height="45" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="154.5" y="291.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#155b9d">2</text>
+<rect x="194" y="263" width="71" height="45" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="229.5" y="291.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#155b9d">2</text>
+<rect x="269" y="263" width="71" height="45" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="304.5" y="291.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#155b9d">2</text>
+<rect x="344" y="263" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="379.5" y="291.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">·</text>
+<rect x="419" y="263" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="454.5" y="291.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">·</text>
+<rect x="494" y="263" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="529.5" y="291.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">·</text>
+<text x="101" y="342.8" text-anchor="end" font-weight="600" font-size="18.00" fill="#152e46">I4</text>
+<rect x="119" y="312" width="71" height="45" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="154.5" y="340.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#155b9d">2</text>
+<rect x="194" y="312" width="71" height="45" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="229.5" y="340.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#155b9d">2</text>
+<rect x="269" y="312" width="71" height="45" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="304.5" y="340.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#155b9d">2</text>
+<rect x="344" y="312" width="71" height="45" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="379.5" y="340.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#155b9d">2</text>
+<rect x="419" y="312" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="454.5" y="340.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">·</text>
+<rect x="494" y="312" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="529.5" y="340.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">·</text>
+<text x="101" y="391.8" text-anchor="end" font-weight="600" font-size="18.00" fill="#152e46">I5</text>
+<rect x="119" y="361" width="71" height="45" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="154.5" y="389.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#155b9d">2</text>
+<rect x="194" y="361" width="71" height="45" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="229.5" y="389.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#155b9d">2</text>
+<rect x="269" y="361" width="71" height="45" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="304.5" y="389.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#155b9d">2</text>
+<rect x="344" y="361" width="71" height="45" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="379.5" y="389.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#155b9d">2</text>
+<rect x="419" y="361" width="71" height="45" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="454.5" y="389.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#155b9d">2</text>
+<rect x="494" y="361" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="529.5" y="389.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">·</text>
+<text x="708" y="140" text-anchor="start" font-weight="600" font-size="20.00" fill="#155b9d">按程序顺序排列</text>
+<text x="708" y="170.3" text-anchor="start" font-weight="400" font-size="18.00" fill="#49637a">每行代表一条消费者指令。</text>
+<text x="708" y="222" text-anchor="start" font-weight="600" font-size="20.00" fill="#155b9d">每个有效格比较两次</text>
+<text x="708" y="252.3" text-anchor="start" font-weight="400" font-size="18.00" fill="#49637a">源 1 和源 2 各比较一次。</text>
+<text x="708" y="304" text-anchor="start" font-weight="600" font-size="20.00" fill="#155b9d">合计 30 个比较器</text>
+<text x="708" y="334.3" text-anchor="start" font-weight="400" font-size="18.00" fill="#49637a">2 × (1 + 2 + 3 + 4 + 5)</text>
+<path d="M26 438H974" stroke="#d5e1ed" stroke-width="1.5"/>
+<text x="30" y="471.65" text-anchor="start" font-weight="400" font-size="19.00" fill="#49637a">同一源命中多个更老写者时，选择其中距离该指令最近的写者。</text>
+</g></svg>

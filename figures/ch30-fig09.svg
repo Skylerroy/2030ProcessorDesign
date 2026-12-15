@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="313" viewBox="0 0 1000 313" role="img" aria-labelledby="title"><title id="title">压缩器 · 从同权输入到不同权重的输出</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#49637a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="26" y="23" width="7" height="29" rx="2" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="48" y="46.45" text-anchor="start" font-weight="600" font-size="27.00" fill="#152e46">压缩器 · 从同权输入到不同权重的输出</text>
+<text x="970" y="42.95" text-anchor="end" font-weight="600" font-size="17.00" fill="#49637a">30 / 09</text>
+<rect x="26" y="74" width="210.065" height="54" rx="4" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="131.032" y="108" text-anchor="middle" font-weight="600" font-size="20.00" fill="white">结构</text>
+<rect x="240.065" y="74" width="301.806" height="54" rx="4" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="390.968" y="108" text-anchor="middle" font-weight="600" font-size="20.00" fill="white">输入</text>
+<rect x="545.871" y="74" width="194.774" height="54" rx="4" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="643.258" y="108" text-anchor="middle" font-weight="600" font-size="20.00" fill="white">本列输出</text>
+<rect x="744.645" y="74" width="225.355" height="54" rx="4" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="857.323" y="108" text-anchor="middle" font-weight="600" font-size="20.00" fill="white">高一列输出</text>
+<rect x="26" y="133" width="210.065" height="54" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="131.032" y="167" text-anchor="middle" font-weight="600" font-size="20.00" fill="#155b9d">3∶2 压缩器</text>
+<rect x="240.065" y="133" width="301.806" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="390.968" y="167" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">x₁、x₂、x₃</text>
+<rect x="545.871" y="133" width="194.774" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="643.258" y="167" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">S</text>
+<rect x="744.645" y="133" width="225.355" height="54" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="857.323" y="167" text-anchor="middle" font-weight="600" font-size="20.00" fill="#04736a">C</text>
+<rect x="26" y="192" width="210.065" height="54" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="131.032" y="226" text-anchor="middle" font-weight="600" font-size="20.00" fill="#155b9d">4∶2 压缩器</text>
+<rect x="240.065" y="192" width="301.806" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="390.968" y="226" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">x₁ 至 x₄ 及 Cin</text>
+<rect x="545.871" y="192" width="194.774" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="643.258" y="226" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">S</text>
+<rect x="744.645" y="192" width="225.355" height="54" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="857.323" y="226" text-anchor="middle" font-weight="600" font-size="20.00" fill="#04736a">C、Cout</text>
+<path d="M26 258H974" stroke="#d5e1ed" stroke-width="1.5"/>
+<text x="30" y="291.65" text-anchor="start" font-weight="400" font-size="19.00" fill="#49637a">以本列权重为 1，4∶2 压缩器满足 x₁ + x₂ + x₃ + x₄ + Cin = S + 2C + 2Cout。</text>
+</g></svg>

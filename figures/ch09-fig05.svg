@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="431" viewBox="0 0 1000 431" role="img" aria-labelledby="title"><title id="title">MESI · 监听其他核的事务</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#49637a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="26" y="23" width="7" height="29" rx="2" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="48" y="46.45" text-anchor="start" font-weight="600" font-size="27.00" fill="#152e46">MESI · 监听其他核的事务</text>
+<text x="970" y="42.95" text-anchor="end" font-weight="600" font-size="17.00" fill="#49637a">9 / 05</text>
+<rect x="26" y="74" width="162.316" height="54" rx="4" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="107.158" y="108" text-anchor="middle" font-weight="600" font-size="20.00" fill="white">本地状态</text>
+<rect x="192.316" y="74" width="378.526" height="54" rx="4" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="381.579" y="108" text-anchor="middle" font-weight="600" font-size="20.00" fill="white">其他核读 BusRd</text>
+<rect x="574.842" y="74" width="395.158" height="54" rx="4" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="772.421" y="108" text-anchor="middle" font-weight="600" font-size="20.00" fill="white">其他核请求独占 BusRdX</text>
+<rect x="26" y="133" width="162.316" height="54" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="107.158" y="167" text-anchor="middle" font-weight="600" font-size="20.00" fill="#155b9d">I　无效</text>
+<rect x="192.316" y="133" width="378.526" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="381.579" y="167" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">保持 I</text>
+<rect x="574.842" y="133" width="395.158" height="54" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="772.421" y="167" text-anchor="middle" font-weight="600" font-size="20.00" fill="#04736a">保持 I</text>
+<rect x="26" y="192" width="162.316" height="54" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="107.158" y="226" text-anchor="middle" font-weight="600" font-size="20.00" fill="#155b9d">S　共享</text>
+<rect x="192.316" y="192" width="378.526" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="381.579" y="226" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">保持 S</text>
+<rect x="574.842" y="192" width="395.158" height="54" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="772.421" y="226" text-anchor="middle" font-weight="600" font-size="20.00" fill="#04736a">本地副本失效，进入 I</text>
+<rect x="26" y="251" width="162.316" height="54" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="107.158" y="285" text-anchor="middle" font-weight="600" font-size="20.00" fill="#155b9d">E　独占</text>
+<rect x="192.316" y="251" width="378.526" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="381.579" y="285" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">降级到 S</text>
+<rect x="574.842" y="251" width="395.158" height="54" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="772.421" y="285" text-anchor="middle" font-weight="600" font-size="20.00" fill="#04736a">进入 I</text>
+<rect x="26" y="310" width="162.316" height="54" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="107.158" y="344" text-anchor="middle" font-weight="600" font-size="20.00" fill="#155b9d">M　已修改</text>
+<rect x="192.316" y="310" width="378.526" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="381.579" y="344" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">提供最新数据，转为 S</text>
+<rect x="574.842" y="310" width="395.158" height="54" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="772.421" y="344" text-anchor="middle" font-weight="600" font-size="20.00" fill="#04736a">提供最新数据，转为 I</text>
+<path d="M26 376H974" stroke="#d5e1ed" stroke-width="1.5"/>
+<text x="30" y="409.65" text-anchor="start" font-weight="400" font-size="19.00" fill="#49637a">M 降为 S 时需要恢复下层的最新副本。无数据的升级请求会使其他共享者失效。</text>
+</g></svg>

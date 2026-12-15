@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="518" viewBox="0 0 1000 518" role="img" aria-labelledby="title"><title id="title">FTQ · 把预测进度与取指进度分开</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#49637a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="26" y="23" width="7" height="29" rx="2" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="48" y="46.45" text-anchor="start" font-weight="600" font-size="27.00" fill="#152e46">FTQ · 把预测进度与取指进度分开</text>
+<text x="970" y="42.95" text-anchor="end" font-weight="600" font-size="17.00" fill="#49637a">17 / 10</text>
+<text x="28" y="125" text-anchor="start" font-weight="600" font-size="20.00" fill="#152e46">写入</text>
+<rect x="174" y="76" width="244" height="85" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="296" y="111.99" text-anchor="middle" font-weight="600" font-size="21.00" fill="#155b9d">分支预测器</text>
+<text x="296" y="139.049" text-anchor="middle" font-weight="400" font-size="19.11" fill="#155b9d">给出后继 PC</text>
+<path d="M422 118.5 L448 118.5" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="452" y="76" width="244" height="85" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="574" y="111.99" text-anchor="middle" font-weight="600" font-size="21.00" fill="#152e46">形成取指块</text>
+<text x="574" y="139.049" text-anchor="middle" font-weight="400" font-size="19.11" fill="#152e46">起点、终点、元数据</text>
+<path d="M700 118.5 L726 118.5" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="730" y="76" width="244" height="85" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="852" y="111.99" text-anchor="middle" font-weight="600" font-size="21.00" fill="#04736a">FTQ 尾部</text>
+<text x="852" y="139.049" text-anchor="middle" font-weight="400" font-size="19.11" fill="#04736a">分配表项</text>
+<text x="28" y="249" text-anchor="start" font-weight="600" font-size="20.00" fill="#152e46">读取</text>
+<rect x="174" y="200" width="244" height="85" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="296" y="235.99" text-anchor="middle" font-weight="600" font-size="21.00" fill="#155b9d">FTQ 取指指针</text>
+<text x="296" y="263.048" text-anchor="middle" font-weight="400" font-size="19.11" fill="#155b9d">选择下一块</text>
+<path d="M422 242.5 L448 242.5" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="452" y="200" width="244" height="85" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="574" y="235.99" text-anchor="middle" font-weight="600" font-size="21.00" fill="#152e46">指令缓存</text>
+<text x="574" y="263.048" text-anchor="middle" font-weight="400" font-size="19.11" fill="#152e46">读取字节</text>
+<path d="M700 242.5 L726 242.5" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="730" y="200" width="244" height="85" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="852" y="235.99" text-anchor="middle" font-weight="600" font-size="21.00" fill="#04736a">对齐与解码</text>
+<text x="852" y="263.048" text-anchor="middle" font-weight="400" font-size="19.11" fill="#04736a">送入流水线</text>
+<text x="28" y="373" text-anchor="start" font-weight="600" font-size="20.00" fill="#152e46">重定向</text>
+<rect x="174" y="324" width="244" height="85" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="296" y="359.99" text-anchor="middle" font-weight="600" font-size="21.00" fill="#155b9d">分支解析</text>
+<text x="296" y="387.048" text-anchor="middle" font-weight="400" font-size="19.11" fill="#155b9d">发现误预测</text>
+<path d="M422 366.5 L448 366.5" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="452" y="324" width="244" height="85" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="574" y="359.99" text-anchor="middle" font-weight="600" font-size="21.00" fill="#152e46">作废年轻表项</text>
+<text x="574" y="387.048" text-anchor="middle" font-weight="400" font-size="19.11" fill="#152e46">修正相关指针</text>
+<path d="M700 366.5 L726 366.5" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="730" y="324" width="244" height="85" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="852" y="359.99" text-anchor="middle" font-weight="600" font-size="21.00" fill="#04736a">从正确目标</text>
+<text x="852" y="387.048" text-anchor="middle" font-weight="400" font-size="19.11" fill="#04736a">重新预测</text>
+<path d="M26 463H974" stroke="#d5e1ed" stroke-width="1.5"/>
+<text x="30" y="496.65" text-anchor="start" font-weight="400" font-size="19.00" fill="#49637a">取指指针可以落后于预测写指针。队列满时预测端需要等待。</text>
+</g></svg>

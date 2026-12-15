@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="444" viewBox="0 0 1000 444" role="img" aria-labelledby="title"><title id="title">依赖矩阵 · 清除已经满足的生产者列</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#49637a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="26" y="23" width="7" height="29" rx="2" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="48" y="46.45" text-anchor="start" font-weight="600" font-size="27.00" fill="#152e46">依赖矩阵 · 清除已经满足的生产者列</text>
+<text x="970" y="42.95" text-anchor="end" font-weight="600" font-size="17.00" fill="#49637a">29 / 14</text>
+<text x="156.5" y="101.3" text-anchor="middle" font-weight="600" font-size="18.00" fill="#49637a">0</text>
+<text x="231.5" y="101.3" text-anchor="middle" font-weight="600" font-size="18.00" fill="#49637a">1</text>
+<text x="306.5" y="101.3" text-anchor="middle" font-weight="600" font-size="18.00" fill="#49637a">2</text>
+<text x="381.5" y="101.3" text-anchor="middle" font-weight="600" font-size="18.00" fill="#49637a">3</text>
+<text x="456.5" y="101.3" text-anchor="middle" font-weight="600" font-size="18.00" fill="#49637a">4</text>
+<text x="101" y="146.8" text-anchor="end" font-weight="600" font-size="18.00" fill="#152e46">0</text>
+<rect x="119" y="116" width="71" height="45" rx="4" fill="#fff1da" stroke="#efb974" stroke-width="1.4"/>
+<text x="154.5" y="144.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#9a4c13">0</text>
+<rect x="194" y="116" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="229.5" y="144.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">0</text>
+<rect x="269" y="116" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="304.5" y="144.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">0</text>
+<rect x="344" y="116" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="379.5" y="144.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">0</text>
+<rect x="419" y="116" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="454.5" y="144.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">0</text>
+<text x="101" y="195.8" text-anchor="end" font-weight="600" font-size="18.00" fill="#152e46">1</text>
+<rect x="119" y="165" width="71" height="45" rx="4" fill="#fbe8e8" stroke="#e6a5a5" stroke-width="1.4"/>
+<text x="154.5" y="193.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#a33636">1</text>
+<rect x="194" y="165" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="229.5" y="193.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">0</text>
+<rect x="269" y="165" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="304.5" y="193.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">0</text>
+<rect x="344" y="165" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="379.5" y="193.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">0</text>
+<rect x="419" y="165" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="454.5" y="193.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">0</text>
+<text x="101" y="244.8" text-anchor="end" font-weight="600" font-size="18.00" fill="#152e46">2</text>
+<rect x="119" y="214" width="71" height="45" rx="4" fill="#fff1da" stroke="#efb974" stroke-width="1.4"/>
+<text x="154.5" y="242.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#9a4c13">0</text>
+<rect x="194" y="214" width="71" height="45" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="229.5" y="242.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#155b9d">1</text>
+<rect x="269" y="214" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="304.5" y="242.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">0</text>
+<rect x="344" y="214" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="379.5" y="242.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">0</text>
+<rect x="419" y="214" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="454.5" y="242.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">0</text>
+<text x="101" y="293.8" text-anchor="end" font-weight="600" font-size="18.00" fill="#152e46">3</text>
+<rect x="119" y="263" width="71" height="45" rx="4" fill="#fbe8e8" stroke="#e6a5a5" stroke-width="1.4"/>
+<text x="154.5" y="291.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#a33636">1</text>
+<rect x="194" y="263" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="229.5" y="291.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">0</text>
+<rect x="269" y="263" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="304.5" y="291.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">0</text>
+<rect x="344" y="263" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="379.5" y="291.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">0</text>
+<rect x="419" y="263" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="454.5" y="291.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">0</text>
+<text x="101" y="342.8" text-anchor="end" font-weight="600" font-size="18.00" fill="#152e46">4</text>
+<rect x="119" y="312" width="71" height="45" rx="4" fill="#fff1da" stroke="#efb974" stroke-width="1.4"/>
+<text x="154.5" y="340.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#9a4c13">0</text>
+<rect x="194" y="312" width="71" height="45" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="229.5" y="340.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#155b9d">1</text>
+<rect x="269" y="312" width="71" height="45" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="304.5" y="340.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#155b9d">1</text>
+<rect x="344" y="312" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="379.5" y="340.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">0</text>
+<rect x="419" y="312" width="71" height="45" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="454.5" y="340.8" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">0</text>
+<text x="708" y="140" text-anchor="start" font-weight="600" font-size="20.00" fill="#155b9d">行表示消费者</text>
+<text x="708" y="170.3" text-anchor="start" font-weight="400" font-size="18.00" fill="#49637a">列表示生产者。</text>
+<text x="708" y="222" text-anchor="start" font-weight="600" font-size="20.00" fill="#155b9d">清除第 0 列</text>
+<text x="708" y="252.3" text-anchor="start" font-weight="400" font-size="18.00" fill="#49637a">第 1、3 行变为全零。</text>
+<text x="708" y="304" text-anchor="start" font-weight="600" font-size="20.00" fill="#155b9d">仍需等待</text>
+<text x="708" y="334.3" text-anchor="start" font-weight="400" font-size="18.00" fill="#49637a">第 2、4 行还有依赖。</text>
+<path d="M26 389H974" stroke="#d5e1ed" stroke-width="1.5"/>
+<text x="30" y="422.65" text-anchor="start" font-weight="400" font-size="19.00" fill="#49637a">假定表项 0 的结果可及时送达。只有有效且没有未满足依赖的表项才能进入就绪集合。</text>
+</g></svg>

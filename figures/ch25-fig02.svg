@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="372" viewBox="0 0 1000 372" role="img" aria-labelledby="title"><title id="title">多端口存储 · 位单元开销示例</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#49637a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="26" y="23" width="7" height="29" rx="2" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="48" y="46.45" text-anchor="start" font-weight="600" font-size="27.00" fill="#152e46">多端口存储 · 位单元开销示例</text>
+<text x="970" y="42.95" text-anchor="end" font-weight="600" font-size="17.00" fill="#49637a">25 / 02</text>
+<rect x="26" y="74" width="312" height="54" rx="4" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="182" y="108" text-anchor="middle" font-weight="600" font-size="20.00" fill="white">组成</text>
+<rect x="342" y="74" width="312" height="54" rx="4" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="498" y="108" text-anchor="middle" font-weight="600" font-size="20.00" fill="white">单端口 6T</text>
+<rect x="658" y="74" width="312" height="54" rx="4" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="814" y="108" text-anchor="middle" font-weight="600" font-size="20.00" fill="white">18 读 6 写模型</text>
+<rect x="26" y="133" width="312" height="54" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="182" y="167" text-anchor="middle" font-weight="600" font-size="20.00" fill="#155b9d">存储节点</text>
+<rect x="342" y="133" width="312" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="498" y="167" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">4 个晶体管</text>
+<rect x="658" y="133" width="312" height="54" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="814" y="167" text-anchor="middle" font-weight="600" font-size="20.00" fill="#04736a">4 个晶体管</text>
+<rect x="26" y="192" width="312" height="54" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="182" y="226" text-anchor="middle" font-weight="600" font-size="20.00" fill="#155b9d">读写接口</text>
+<rect x="342" y="192" width="312" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="498" y="226" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">2 个访问管</text>
+<rect x="658" y="192" width="312" height="54" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="814" y="226" text-anchor="middle" font-weight="600" font-size="20.00" fill="#04736a">按端口电路分别计数</text>
+<rect x="26" y="251" width="312" height="54" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="182" y="285" text-anchor="middle" font-weight="600" font-size="20.00" fill="#155b9d">布线</text>
+<rect x="342" y="251" width="312" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="498" y="285" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">一对位线与字线</text>
+<rect x="658" y="251" width="312" height="54" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="814" y="285" text-anchor="middle" font-weight="600" font-size="20.00" fill="#04736a">多组位线、字线及译码</text>
+<path d="M26 317H974" stroke="#d5e1ed" stroke-width="1.5"/>
+<text x="30" y="350.65" text-anchor="start" font-weight="400" font-size="19.00" fill="#49637a">晶体管数取决于端口拓扑。读口隔离、共享写入与分体实现会改变计数。</text>
+</g></svg>

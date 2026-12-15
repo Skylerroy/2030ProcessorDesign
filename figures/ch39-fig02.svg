@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="351" viewBox="0 0 1000 351" role="img" aria-labelledby="title"><title id="title">分支误预测 · 回退分配指针</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#49637a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="26" y="23" width="7" height="29" rx="2" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="48" y="46.45" text-anchor="start" font-weight="600" font-size="27.00" fill="#152e46">分支误预测 · 回退分配指针</text>
+<text x="970" y="42.95" text-anchor="end" font-weight="600" font-size="17.00" fill="#49637a">39 / 02</text>
+<text x="26" y="107" text-anchor="start" font-weight="600" font-size="20.00" fill="#152e46">发现误预测</text>
+<rect x="190" y="74" width="94.5" height="52" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="237.25" y="106.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#155b9d">I0</text>
+<rect x="288.5" y="74" width="94.5" height="52" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="335.75" y="106.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#155b9d">I1</text>
+<rect x="387" y="74" width="94.5" height="52" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="434.25" y="106.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#155b9d">I2</text>
+<rect x="485.5" y="74" width="94.5" height="52" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="532.75" y="106.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#04736a">B3</text>
+<rect x="584" y="74" width="94.5" height="52" rx="8" fill="#fbe8e8" stroke="#e6a5a5" stroke-width="1.4"/>
+<text x="631.25" y="106.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#a33636">I4</text>
+<rect x="682.5" y="74" width="94.5" height="52" rx="8" fill="#fbe8e8" stroke="#e6a5a5" stroke-width="1.4"/>
+<text x="729.75" y="106.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#a33636">I5</text>
+<rect x="781" y="74" width="94.5" height="52" rx="8" fill="#fbe8e8" stroke="#e6a5a5" stroke-width="1.4"/>
+<text x="828.25" y="106.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#a33636">I6</text>
+<rect x="879.5" y="74" width="94.5" height="52" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="926.75" y="106.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#152e46">空</text>
+<text x="26" y="172" text-anchor="start" font-weight="600" font-size="20.00" fill="#152e46">清除错误路径</text>
+<rect x="190" y="139" width="94.5" height="52" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="237.25" y="171.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#155b9d">I0</text>
+<rect x="288.5" y="139" width="94.5" height="52" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="335.75" y="171.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#155b9d">I1</text>
+<rect x="387" y="139" width="94.5" height="52" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="434.25" y="171.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#155b9d">I2</text>
+<rect x="485.5" y="139" width="94.5" height="52" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="532.75" y="171.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#155b9d">B3</text>
+<rect x="584" y="139" width="94.5" height="52" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="631.25" y="171.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#152e46">·</text>
+<rect x="682.5" y="139" width="94.5" height="52" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="729.75" y="171.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#152e46">·</text>
+<rect x="781" y="139" width="94.5" height="52" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="828.25" y="171.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#152e46">·</text>
+<rect x="879.5" y="139" width="94.5" height="52" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="926.75" y="171.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#152e46">·</text>
+<text x="26" y="237" text-anchor="start" font-weight="600" font-size="20.00" fill="#152e46">重新分配</text>
+<rect x="190" y="204" width="94.5" height="52" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="237.25" y="236.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#155b9d">I0</text>
+<rect x="288.5" y="204" width="94.5" height="52" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="335.75" y="236.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#155b9d">I1</text>
+<rect x="387" y="204" width="94.5" height="52" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="434.25" y="236.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#155b9d">I2</text>
+<rect x="485.5" y="204" width="94.5" height="52" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="532.75" y="236.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#04736a">B3</text>
+<rect x="584" y="204" width="94.5" height="52" rx="8" fill="#fff1da" stroke="#efb974" stroke-width="1.4"/>
+<text x="631.25" y="236.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#9a4c13">J4</text>
+<rect x="682.5" y="204" width="94.5" height="52" rx="8" fill="#fff1da" stroke="#efb974" stroke-width="1.4"/>
+<text x="729.75" y="236.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#9a4c13">J5</text>
+<rect x="781" y="204" width="94.5" height="52" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="828.25" y="236.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#152e46">·</text>
+<rect x="879.5" y="204" width="94.5" height="52" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="926.75" y="236.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#152e46">·</text>
+<path d="M26 296H974" stroke="#d5e1ed" stroke-width="1.5"/>
+<text x="30" y="329.65" text-anchor="start" font-weight="400" font-size="19.00" fill="#49637a">此图用尾指针指向下一空位。撤销 I4 至 I6 后，J4 使用原 I4 的槽位。</text>
+</g></svg>

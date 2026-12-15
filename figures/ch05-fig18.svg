@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="431" viewBox="0 0 1000 431" role="img" aria-labelledby="title"><title id="title">写缓冲 · 四个表项的字段示例</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#49637a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="26" y="23" width="7" height="29" rx="2" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="48" y="46.45" text-anchor="start" font-weight="600" font-size="27.00" fill="#152e46">写缓冲 · 四个表项的字段示例</text>
+<text x="970" y="42.95" text-anchor="end" font-weight="600" font-size="17.00" fill="#49637a">5 / 18</text>
+<rect x="26" y="74" width="185.6" height="54" rx="4" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="118.8" y="108" text-anchor="middle" font-weight="600" font-size="20.00" fill="white">位置</text>
+<rect x="215.6" y="74" width="185.6" height="54" rx="4" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="308.4" y="108" text-anchor="middle" font-weight="600" font-size="20.00" fill="white">缓存行地址</text>
+<rect x="405.2" y="74" width="185.6" height="54" rx="4" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="498" y="108" text-anchor="middle" font-weight="600" font-size="20.00" fill="white">数据</text>
+<rect x="594.8" y="74" width="185.6" height="54" rx="4" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="687.6" y="108" text-anchor="middle" font-weight="600" font-size="20.00" fill="white">有效字节</text>
+<rect x="784.4" y="74" width="185.6" height="54" rx="4" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="877.2" y="108" text-anchor="middle" font-weight="600" font-size="20.00" fill="white">状态</text>
+<rect x="26" y="133" width="185.6" height="54" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="118.8" y="167" text-anchor="middle" font-weight="600" font-size="20.00" fill="#155b9d">0　队首</text>
+<rect x="215.6" y="133" width="185.6" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="308.4" y="167" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">A</text>
+<rect x="405.2" y="133" width="185.6" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="498" y="167" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">64 B</text>
+<rect x="594.8" y="133" width="185.6" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="687.6" y="167" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">0–7</text>
+<rect x="784.4" y="133" width="185.6" height="54" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="877.2" y="167" text-anchor="middle" font-weight="600" font-size="20.00" fill="#04736a">待排出</text>
+<rect x="26" y="192" width="185.6" height="54" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="118.8" y="226" text-anchor="middle" font-weight="600" font-size="20.00" fill="#155b9d">1</text>
+<rect x="215.6" y="192" width="185.6" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="308.4" y="226" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">B</text>
+<rect x="405.2" y="192" width="185.6" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="498" y="226" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">64 B</text>
+<rect x="594.8" y="192" width="185.6" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="687.6" y="226" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">8–15</text>
+<rect x="784.4" y="192" width="185.6" height="54" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="877.2" y="226" text-anchor="middle" font-weight="600" font-size="20.00" fill="#04736a">有效</text>
+<rect x="26" y="251" width="185.6" height="54" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="118.8" y="285" text-anchor="middle" font-weight="600" font-size="20.00" fill="#155b9d">2</text>
+<rect x="215.6" y="251" width="185.6" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="308.4" y="285" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">C</text>
+<rect x="405.2" y="251" width="185.6" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="498" y="285" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">64 B</text>
+<rect x="594.8" y="251" width="185.6" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="687.6" y="285" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">0–3</text>
+<rect x="784.4" y="251" width="185.6" height="54" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="877.2" y="285" text-anchor="middle" font-weight="600" font-size="20.00" fill="#04736a">有效</text>
+<rect x="26" y="310" width="185.6" height="54" rx="4" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="118.8" y="344" text-anchor="middle" font-weight="600" font-size="20.00" fill="#155b9d">3　队尾</text>
+<rect x="215.6" y="310" width="185.6" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="308.4" y="344" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">—</text>
+<rect x="405.2" y="310" width="185.6" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="498" y="344" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">—</text>
+<rect x="594.8" y="310" width="185.6" height="54" rx="4" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="687.6" y="344" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">—</text>
+<rect x="784.4" y="310" width="185.6" height="54" rx="4" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="877.2" y="344" text-anchor="middle" font-weight="600" font-size="20.00" fill="#04736a">空闲</text>
+<path d="M26 376H974" stroke="#d5e1ed" stroke-width="1.5"/>
+<text x="30" y="409.65" text-anchor="start" font-weight="400" font-size="19.00" fill="#49637a">以每行 64 字节为例，每个字节对应一位有效标志。仅在地址和排序条件允许时合并写入。</text>
+</g></svg>

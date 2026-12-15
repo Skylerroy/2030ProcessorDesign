@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="410" viewBox="0 0 1000 410" role="img" aria-labelledby="title"><title id="title">Zen 4 · 整数运算与地址生成</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#49637a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="26" y="23" width="7" height="29" rx="2" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="48" y="46.45" text-anchor="start" font-weight="600" font-size="27.00" fill="#152e46">Zen 4 · 整数运算与地址生成</text>
+<text x="970" y="42.95" text-anchor="end" font-weight="600" font-size="17.00" fill="#49637a">35 / 06</text>
+<rect x="30" y="74" width="940" height="57" rx="8" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="500" y="109.85" text-anchor="middle" font-weight="600" font-size="21.00" fill="white">整数调度与端口选择</text>
+<path d="M92 134 L92 178" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="30" y="182" width="124" height="58" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="92" y="218.35" text-anchor="middle" font-weight="600" font-size="21.00" fill="#155b9d">ALU 0</text>
+<path d="M228 134 L228 178" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="166" y="182" width="124" height="58" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="228" y="218.35" text-anchor="middle" font-weight="600" font-size="21.00" fill="#155b9d">ALU 1</text>
+<path d="M364 134 L364 178" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="302" y="182" width="124" height="58" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="364" y="218.35" text-anchor="middle" font-weight="600" font-size="21.00" fill="#155b9d">ALU 2</text>
+<path d="M500 134 L500 178" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="438" y="182" width="124" height="58" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="500" y="218.35" text-anchor="middle" font-weight="600" font-size="21.00" fill="#155b9d">ALU 3</text>
+<path d="M636 134 L636 178" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="574" y="182" width="124" height="58" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="636" y="218.35" text-anchor="middle" font-weight="600" font-size="21.00" fill="#04736a">AGU 0</text>
+<path d="M772 134 L772 178" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="710" y="182" width="124" height="58" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="772" y="218.35" text-anchor="middle" font-weight="600" font-size="21.00" fill="#04736a">AGU 1</text>
+<path d="M908 134 L908 178" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="846" y="182" width="124" height="58" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="908" y="218.35" text-anchor="middle" font-weight="600" font-size="21.00" fill="#04736a">AGU 2</text>
+<rect x="30" y="265" width="532" height="64" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="296" y="304.35" text-anchor="middle" font-weight="600" font-size="21.00" fill="#155b9d">整数结果与旁路网络</text>
+<rect x="574" y="265" width="396" height="64" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="772" y="304.35" text-anchor="middle" font-weight="600" font-size="21.00" fill="#04736a">访存地址与数据缓存</text>
+<path d="M26 355H974" stroke="#d5e1ed" stroke-width="1.5"/>
+<text x="30" y="388.65" text-anchor="start" font-weight="400" font-size="19.00" fill="#49637a">ALU 和 AGU 表示不同的功能资源。指令能使用哪些端口取决于具体操作。</text>
+</g></svg>

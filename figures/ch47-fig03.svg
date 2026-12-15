@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="534" viewBox="0 0 1000 534" role="img" aria-labelledby="title"><title id="title">目录式 MESI · 读缺失遇到另一核的脏副本</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#49637a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="26" y="23" width="7" height="29" rx="2" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="48" y="46.45" text-anchor="start" font-weight="600" font-size="27.00" fill="#152e46">目录式 MESI · 读缺失遇到另一核的脏副本</text>
+<text x="970" y="42.95" text-anchor="end" font-weight="600" font-size="17.00" fill="#49637a">47 / 03</text>
+<rect x="36" y="76" width="268" height="53" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="170" y="109.85" text-anchor="middle" font-weight="600" font-size="21.00" fill="#155b9d">B　请求核</text>
+<path d="M170 130V455" stroke="#91a4b6" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="366" y="76" width="268" height="53" rx="8" fill="#efeafb" stroke="#baa7df" stroke-width="1.4"/>
+<text x="500" y="109.85" text-anchor="middle" font-weight="600" font-size="21.00" fill="#61449c">H　归属节点</text>
+<path d="M500 130V455" stroke="#91a4b6" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="696" y="76" width="268" height="53" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="830" y="109.85" text-anchor="middle" font-weight="600" font-size="21.00" fill="#04736a">A　原所有者</text>
+<path d="M830 130V455" stroke="#91a4b6" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M170 183 L500 183" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<text x="335" y="169" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">① 请求共享读</text>
+<path d="M500 245 L830 245" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<text x="665" y="231" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">② 转发读请求</text>
+<path d="M830 307 L170 307" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<text x="500" y="293" text-anchor="middle" font-weight="600" font-size="20.00" fill="#155b9d">③ 返回最新的 64 字节数据</text>
+<path d="M830 369 L500 369" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<text x="665" y="355" text-anchor="middle" font-weight="600" font-size="20.00" fill="#155b9d">④ 回送数据并确认降级</text>
+<path d="M500 431 L170 431" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<text x="335" y="417" text-anchor="middle" font-weight="600" font-size="20.00" fill="#152e46">⑤ 授予共享权限</text>
+<path d="M26 479H974" stroke="#d5e1ed" stroke-width="1.5"/>
+<text x="30" y="512.65" text-anchor="start" font-weight="400" font-size="19.00" fill="#49637a">时间向下。数据和权限可以沿不同路径返回，B 在本例中等两者都到达后完成读取。</text>
+</g></svg>

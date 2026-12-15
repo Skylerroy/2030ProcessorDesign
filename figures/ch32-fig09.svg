@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="550" viewBox="0 0 1000 550" role="img" aria-labelledby="title"><title id="title">矩阵乘累加 · 四行四列的计算示例</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#49637a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="26" y="23" width="7" height="29" rx="2" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="48" y="46.45" text-anchor="start" font-weight="600" font-size="27.00" fill="#152e46">矩阵乘累加 · 四行四列的计算示例</text>
+<text x="970" y="42.95" text-anchor="end" font-weight="600" font-size="17.00" fill="#49637a">32 / 09</text>
+<text x="215" y="101.3" text-anchor="middle" font-weight="600" font-size="18.00" fill="#155b9d">B 列 0</text>
+<path d="M215 115 L215 145" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<text x="68" y="182.3" text-anchor="middle" font-weight="600" font-size="18.00" fill="#04736a">A 行 0</text>
+<path d="M110 176 L162 176" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="170" y="153" width="90" height="48" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="215" y="182.95" text-anchor="middle" font-weight="600" font-size="17.00" fill="#04736a">PE 00</text>
+<path d="M215 203 L215 234" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<path d="M263 177 L307 177" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="312" y="153" width="90" height="48" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="357" y="182.95" text-anchor="middle" font-weight="600" font-size="17.00" fill="#155b9d">PE 01</text>
+<path d="M357 203 L357 234" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<path d="M405 177 L449 177" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="454" y="153" width="90" height="48" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="499" y="182.95" text-anchor="middle" font-weight="600" font-size="17.00" fill="#155b9d">PE 02</text>
+<path d="M499 203 L499 234" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<path d="M547 177 L591 177" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="596" y="153" width="90" height="48" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="641" y="182.95" text-anchor="middle" font-weight="600" font-size="17.00" fill="#155b9d">PE 03</text>
+<path d="M641 203 L641 234" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<text x="357" y="101.3" text-anchor="middle" font-weight="600" font-size="18.00" fill="#155b9d">B 列 1</text>
+<path d="M357 115 L357 145" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<text x="68" y="267.3" text-anchor="middle" font-weight="600" font-size="18.00" fill="#04736a">A 行 1</text>
+<path d="M110 261 L162 261" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="170" y="238" width="90" height="48" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="215" y="267.95" text-anchor="middle" font-weight="600" font-size="17.00" fill="#155b9d">PE 10</text>
+<path d="M215 288 L215 319" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<path d="M263 262 L307 262" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="312" y="238" width="90" height="48" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="357" y="267.95" text-anchor="middle" font-weight="600" font-size="17.00" fill="#04736a">PE 11</text>
+<path d="M357 288 L357 319" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<path d="M405 262 L449 262" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="454" y="238" width="90" height="48" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="499" y="267.95" text-anchor="middle" font-weight="600" font-size="17.00" fill="#155b9d">PE 12</text>
+<path d="M499 288 L499 319" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<path d="M547 262 L591 262" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="596" y="238" width="90" height="48" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="641" y="267.95" text-anchor="middle" font-weight="600" font-size="17.00" fill="#155b9d">PE 13</text>
+<path d="M641 288 L641 319" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<text x="499" y="101.3" text-anchor="middle" font-weight="600" font-size="18.00" fill="#155b9d">B 列 2</text>
+<path d="M499 115 L499 145" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<text x="68" y="352.3" text-anchor="middle" font-weight="600" font-size="18.00" fill="#04736a">A 行 2</text>
+<path d="M110 346 L162 346" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="170" y="323" width="90" height="48" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="215" y="352.95" text-anchor="middle" font-weight="600" font-size="17.00" fill="#155b9d">PE 20</text>
+<path d="M215 373 L215 404" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<path d="M263 347 L307 347" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="312" y="323" width="90" height="48" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="357" y="352.95" text-anchor="middle" font-weight="600" font-size="17.00" fill="#155b9d">PE 21</text>
+<path d="M357 373 L357 404" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<path d="M405 347 L449 347" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="454" y="323" width="90" height="48" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="499" y="352.95" text-anchor="middle" font-weight="600" font-size="17.00" fill="#04736a">PE 22</text>
+<path d="M499 373 L499 404" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<path d="M547 347 L591 347" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="596" y="323" width="90" height="48" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="641" y="352.95" text-anchor="middle" font-weight="600" font-size="17.00" fill="#155b9d">PE 23</text>
+<path d="M641 373 L641 404" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<text x="641" y="101.3" text-anchor="middle" font-weight="600" font-size="18.00" fill="#155b9d">B 列 3</text>
+<path d="M641 115 L641 145" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<text x="68" y="437.3" text-anchor="middle" font-weight="600" font-size="18.00" fill="#04736a">A 行 3</text>
+<path d="M110 431 L162 431" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="170" y="408" width="90" height="48" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="215" y="437.95" text-anchor="middle" font-weight="600" font-size="17.00" fill="#155b9d">PE 30</text>
+<path d="M263 432 L307 432" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="312" y="408" width="90" height="48" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="357" y="437.95" text-anchor="middle" font-weight="600" font-size="17.00" fill="#155b9d">PE 31</text>
+<path d="M405 432 L449 432" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="454" y="408" width="90" height="48" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="499" y="437.95" text-anchor="middle" font-weight="600" font-size="17.00" fill="#155b9d">PE 32</text>
+<path d="M547 432 L591 432" fill="none" stroke="#49637a" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="596" y="408" width="90" height="48" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="641" y="437.95" text-anchor="middle" font-weight="600" font-size="17.00" fill="#04736a">PE 33</text>
+<rect x="753" y="173" width="214" height="103" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="860" y="207.04" text-anchor="middle" font-weight="600" font-size="18.00" fill="#152e46">数据按拍传递</text>
+<text x="860" y="230.233" text-anchor="middle" font-weight="400" font-size="16.38" fill="#152e46">横向送入 A</text>
+<text x="860" y="253.993" text-anchor="middle" font-weight="400" font-size="16.38" fill="#152e46">纵向送入 B</text>
+<rect x="753" y="319" width="214" height="103" rx="8" fill="#fff1da" stroke="#efb974" stroke-width="1.4"/>
+<text x="860" y="353.04" text-anchor="middle" font-weight="600" font-size="18.00" fill="#9a4c13">每个 PE</text>
+<text x="860" y="376.233" text-anchor="middle" font-weight="400" font-size="16.38" fill="#9a4c13">对相应行和列</text>
+<text x="860" y="399.993" text-anchor="middle" font-weight="400" font-size="16.38" fill="#9a4c13">做乘累加</text>
+<path d="M26 495H974" stroke="#d5e1ed" stroke-width="1.5"/>
+<text x="30" y="528.65" text-anchor="start" font-weight="400" font-size="19.00" fill="#49637a">输入按到达时刻错开，使相同归约下标的元素在对应 PE 相遇。</text>
+</g></svg>

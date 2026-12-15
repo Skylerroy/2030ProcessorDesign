@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="416" viewBox="0 0 1000 416" role="img" aria-labelledby="title"><title id="title">ROB 重命名 · 数据相关与按序提交</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#49637a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="26" y="23" width="7" height="29" rx="2" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="48" y="46.45" text-anchor="start" font-weight="600" font-size="27.00" fill="#152e46">ROB 重命名 · 数据相关与按序提交</text>
+<text x="970" y="42.95" text-anchor="end" font-weight="600" font-size="17.00" fill="#49637a">24 / 07</text>
+<text x="26" y="107" text-anchor="start" font-weight="600" font-size="20.00" fill="#152e46">周期</text>
+<rect x="190" y="74" width="83.5556" height="52" rx="8" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="231.778" y="106.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="white">C1</text>
+<rect x="277.556" y="74" width="83.5556" height="52" rx="8" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="319.333" y="106.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="white">C2</text>
+<rect x="365.111" y="74" width="83.5556" height="52" rx="8" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="406.889" y="106.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="white">C3</text>
+<rect x="452.667" y="74" width="83.5556" height="52" rx="8" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="494.444" y="106.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="white">C4</text>
+<rect x="540.222" y="74" width="83.5556" height="52" rx="8" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="582" y="106.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="white">C5</text>
+<rect x="627.778" y="74" width="83.5556" height="52" rx="8" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="669.556" y="106.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="white">C6</text>
+<rect x="715.333" y="74" width="83.5556" height="52" rx="8" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="757.111" y="106.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="white">C7</text>
+<rect x="802.889" y="74" width="83.5556" height="52" rx="8" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="844.667" y="106.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="white">C8</text>
+<rect x="890.444" y="74" width="83.5556" height="52" rx="8" fill="#152e46" stroke="#152e46" stroke-width="1.4"/>
+<text x="932.222" y="106.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="white">C9</text>
+<text x="26" y="172" text-anchor="start" font-weight="600" font-size="20.00" fill="#152e46">I1　ADD</text>
+<rect x="190" y="139" width="83.5556" height="52" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="231.778" y="171.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#155b9d">分配</text>
+<rect x="277.556" y="139" width="83.5556" height="52" rx="8" fill="#efeafb" stroke="#baa7df" stroke-width="1.4"/>
+<text x="319.333" y="171.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#61449c">读源</text>
+<rect x="365.111" y="139" width="83.5556" height="52" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="406.889" y="171.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#04736a">执行</text>
+<rect x="452.667" y="139" width="83.5556" height="52" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="494.444" y="171.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#155b9d">写回</text>
+<rect x="540.222" y="139" width="83.5556" height="52" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="582" y="171.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#152e46">等待</text>
+<rect x="627.778" y="139" width="83.5556" height="52" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="669.556" y="171.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#152e46">等待</text>
+<rect x="715.333" y="139" width="83.5556" height="52" rx="8" fill="#fff1da" stroke="#efb974" stroke-width="1.4"/>
+<text x="757.111" y="171.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#9a4c13">提交</text>
+<rect x="802.889" y="139" width="83.5556" height="52" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="844.667" y="171.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#152e46">·</text>
+<rect x="890.444" y="139" width="83.5556" height="52" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="932.222" y="171.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#152e46">·</text>
+<text x="26" y="237" text-anchor="start" font-weight="600" font-size="20.00" fill="#152e46">I2　SUB</text>
+<rect x="190" y="204" width="83.5556" height="52" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="231.778" y="236.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#155b9d">分配</text>
+<rect x="277.556" y="204" width="83.5556" height="52" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="319.333" y="236.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#152e46">等待</text>
+<rect x="365.111" y="204" width="83.5556" height="52" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="406.889" y="236.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#152e46">等待</text>
+<rect x="452.667" y="204" width="83.5556" height="52" rx="8" fill="#efeafb" stroke="#baa7df" stroke-width="1.4"/>
+<text x="494.444" y="236.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#61449c">旁路</text>
+<rect x="540.222" y="204" width="83.5556" height="52" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="582" y="236.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#04736a">执行</text>
+<rect x="627.778" y="204" width="83.5556" height="52" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="669.556" y="236.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#155b9d">写回</text>
+<rect x="715.333" y="204" width="83.5556" height="52" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="757.111" y="236.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#152e46">等待</text>
+<rect x="802.889" y="204" width="83.5556" height="52" rx="8" fill="#fff1da" stroke="#efb974" stroke-width="1.4"/>
+<text x="844.667" y="236.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#9a4c13">提交</text>
+<rect x="890.444" y="204" width="83.5556" height="52" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="932.222" y="236.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#152e46">·</text>
+<text x="26" y="302" text-anchor="start" font-weight="600" font-size="20.00" fill="#152e46">I3　MUL</text>
+<rect x="190" y="269" width="83.5556" height="52" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="231.778" y="301.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#155b9d">分配</text>
+<rect x="277.556" y="269" width="83.5556" height="52" rx="8" fill="#efeafb" stroke="#baa7df" stroke-width="1.4"/>
+<text x="319.333" y="301.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#61449c">读源</text>
+<rect x="365.111" y="269" width="83.5556" height="52" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="406.889" y="301.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#04736a">执行</text>
+<rect x="452.667" y="269" width="83.5556" height="52" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="494.444" y="301.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#04736a">执行</text>
+<rect x="540.222" y="269" width="83.5556" height="52" rx="8" fill="#ddf5ef" stroke="#76c6b6" stroke-width="1.4"/>
+<text x="582" y="301.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#04736a">执行</text>
+<rect x="627.778" y="269" width="83.5556" height="52" rx="8" fill="#e5f1ff" stroke="#91b9e3" stroke-width="1.4"/>
+<text x="669.556" y="301.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#155b9d">写回</text>
+<rect x="715.333" y="269" width="83.5556" height="52" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="757.111" y="301.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#152e46">等待</text>
+<rect x="802.889" y="269" width="83.5556" height="52" rx="8" fill="#eff4f9" stroke="#c6d5e1" stroke-width="1.4"/>
+<text x="844.667" y="301.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#152e46">等待</text>
+<rect x="890.444" y="269" width="83.5556" height="52" rx="8" fill="#fff1da" stroke="#efb974" stroke-width="1.4"/>
+<text x="932.222" y="301.65" text-anchor="middle" font-weight="600" font-size="19.00" fill="#9a4c13">提交</text>
+<path d="M26 361H974" stroke="#d5e1ed" stroke-width="1.5"/>
+<text x="30" y="394.65" text-anchor="start" font-weight="400" font-size="19.00" fill="#49637a">I2 在 C4 获得 I1 的结果。I3 与两者独立，但仍在 I2 之后提交。</text>
+</g></svg>
